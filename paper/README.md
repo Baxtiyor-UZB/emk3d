@@ -6,17 +6,17 @@ runs); the paper shows a subset.
 
 | paper | file |
 |---|---|
-| Table I (boundary conditions) | — (no computation; see `emc3d/core.py`, `wind_bcs`) |
-| Table II (manufactured solution) | `tables/T01_V1_MMS.md` |
-| Table III (lid-driven cavity); channel, Sec. III C | `tables/T02_V2_V3_cavity_channel.md` |
-| Sec. III D–E (scalar conservation, cube GCI, rotation invariance), Sec. IV A (Kato–Launder) | `tables/T03_cube_V5_V6_V7_Val1a.md` |
-| Table IV (path independence) | `tables/T04_path_independence.md` |
-| Table V (AIJ Case A) | `tables/T05_Val1b_AIJ_caseA.md` |
-| Table VI (CODASC) | `tables/T06_Val3_CODASC.md` |
-| Table VII (horizontal homogeneity) | `tables/T07_V4_inflow_homogeneity.md` |
-| Table VIII (Tashkent, 8 wind directions) | `tables/T08_Tashkent.md` |
-| Table IX (traffic scenarios) | `tables/T10_traffic_scenarios.md` |
-| Table X (CPU vs GPU) | `tables/T09_performance.md` |
+| Table 1 (boundary conditions) | — (no computation; see `emc3d/core.py`, `wind_bcs`) |
+| Table 2 (manufactured solution) | `tables/T01_V1_MMS.md` |
+| Table 3 (lid-driven cavity); channel, Section 3.3 | `tables/T02_V2_V3_cavity_channel.md` |
+| Sections 3.4–3.5 (scalar conservation, cube GCI, rotation invariance), Section 4.1 (Kato–Launder) | `tables/T03_cube_V5_V6_V7_Val1a.md` |
+| Table 4 (path independence) | `tables/T04_path_independence.md` |
+| Table 5 (AIJ Case A) | `tables/T05_Val1b_AIJ_caseA.md` |
+| Table 6 (CODASC) | `tables/T06_Val3_CODASC.md` |
+| Table 7 (horizontal homogeneity) | `tables/T07_V4_inflow_homogeneity.md` |
+| Table 8 (Tashkent, 8 wind directions) | `tables/T08_Tashkent.md` |
+| Table 9 (traffic scenarios) | `tables/T10_traffic_scenarios.md` |
+| Table 10 (CPU vs GPU) | `tables/T09_performance.md` |
 
 | paper | file | produced by |
 |---|---|---|
