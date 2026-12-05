@@ -49,6 +49,8 @@ Observed order p:
 
 b/8–b/12–b/16: monotonic=True, p=2.36, extrapolated 2.111, GCI_fine 2.9 % → **X_R/b = 2.16 ± 0.06** (Martinuzzi–Tropea 1.61)
 
+*Note (December 2026): this three-grid estimate is superseded. The change between grids does not decrease (−0.041, −0.049), so the sequence is not in the asymptotic range; the paper and `paper/tables/T03_cube_V5_V6_V7_Val1a.md` report the conservative two-grid estimate (p = 2, F_s = 3): GCI = 8.8 %, X_R/b = 2.16 ± 0.19.*
+
 ## V-7 Invariance to wind direction (cube b/8, tol 1e-8; `results/06_V7_rotation/`)
 
 - θ=90 (--swapxy) vs rotated θ=0: u,v,w,p ≤ 5e-7, k 8e-6, ε 1.5e-6

@@ -1,6 +1,6 @@
 # Development log: excerpts cited by the tables
 
-The path-independence study (paper Sec. "Path independence", Table IV; `paper/tables/T04_path_independence.md`) rests partly on
+The path-independence study (paper Sec. "Path independence", Table 4; `paper/tables/T04_path_independence.md`) rests partly on
 runs made with solver versions v0.7–v0.8, and `paper/tables/T09_performance.md` quotes one CPU timing of v0.4; the result
 folders of those versions are not part of this repository. This file is an English
 translation of the corresponding entries of the authors' development log (kept in Uzbek). Entries are labelled by their line
