@@ -4,31 +4,34 @@ title: "emc3d: GPU-accelerated finite-volume RANS solver for urban pollutant dis
 version: "0.10.0"
 date-released: "2026-12-05"
 license: MIT
-repository-code: "https://github.com/Baxtiyor-UZB/emc3d"
+repository-code: "https://github.com/Baxtiyor-UZB/emk3d"
 keywords: [RANS, k-epsilon, finite volume, urban dispersion, GPU, CFD, verification and validation]
 authors: &authors
   - family-names: Boborakhimov
     given-names: Bakhtiyor I.
-    affiliation: "Digital Technologies and Artificial Intelligence Research Institute, Tashkent, Uzbekistan"
-  - family-names: Sharipov
-    given-names: Daler K.
-    affiliation: "Angren University, Angren, Uzbekistan"
-  - family-names: Muradov
-    given-names: Farrukh A.
-    affiliation: "Samarkand State University named after Sharof Rashidov, Samarkand, Uzbekistan"
+    affiliation: "Digital Technologies and Artificial Intelligence Development Research Institute, Tashkent, Uzbekistan"
   - family-names: Tashtemirova
     given-names: Nadira N.
-    affiliation: "Digital Technologies and Artificial Intelligence Research Institute, Tashkent, Uzbekistan"
-  - family-names: Nasrullayev
-    given-names: Parvizjon A.
-    affiliation: "Ministry of Digital Technologies of the Republic of Uzbekistan, Tashkent, Uzbekistan"
-  - family-names: Rahmanov
-    given-names: Azim A.
-    affiliation: "Samarkand Sector, Ministry of Digital Technologies of the Republic of Uzbekistan, Samarkand, Uzbekistan"
+    affiliation: "Digital Technologies and Artificial Intelligence Development Research Institute, Tashkent, Uzbekistan"
+  - family-names: Narzullayeva
+    given-names: Nigora U.
+    affiliation: "Samarkand State University named after Sharof Rashidov, Samarkand, Uzbekistan"
+  - family-names: Eshboyeva
+    given-names: Nodira F.
+    affiliation: "Tashkent State Agrarian University, Tashkent, Uzbekistan"
+  - family-names: Islamova
+    given-names: Odila A.
+    affiliation: "Tashkent University of Information Technologies, Tashkent, Uzbekistan"
+  - family-names: Chay
+    given-names: Zoya S.
+    affiliation: "Tashkent University of Information Technologies, Tashkent, Uzbekistan"
+  - family-names: Noraliev
+    given-names: Nurilla X.
+    affiliation: "Tashkent State Agrarian University, Tashkent, Uzbekistan"
 preferred-citation:
   type: article
   title: "A path-independent, GPU-accelerated finite-volume RANS solver with direction-adaptive open boundaries for urban pollutant dispersion: Mathematical model, numerical method, verification and validation"
   authors: *authors
-  journal: "Physics of Fluids"
+  journal: "Mathematics"
   year: 2026
   status: submitted

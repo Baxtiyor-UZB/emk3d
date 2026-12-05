@@ -7,9 +7,9 @@ double precision, on an NVIDIA GPU (CuPy).
 
 This repository contains the code, input data, run scripts and results behind the paper
 
-> B. I. Boborakhimov, D. K. Sharipov, F. A. Muradov, N. N. Tashtemirova, P. A. Nasrullayev, A. A. Rahmanov,
+> B. I. Boborakhimov, N. N. Tashtemirova, N. U. Narzullayeva, N. F. Eshboyeva, O. A. Islamova, Z. S. Chay, N. X. Noraliev,
 > *A path-independent, GPU-accelerated finite-volume RANS solver with direction-adaptive open boundaries for urban pollutant
-> dispersion: Mathematical model, numerical method, verification and validation*, submitted to Physics of Fluids (2026).
+> dispersion: Mathematical model, numerical method, verification and validation*, submitted to Mathematics (2026).
 
 Every number in the paper's tables can be rebuilt from the files in `results/` with one script (see
 [Rebuilding the tables and figures](#rebuilding-the-tables-and-figures)); every result folder holds the log and summary of the run
