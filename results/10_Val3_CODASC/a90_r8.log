@@ -1,0 +1,60 @@
+CODASC W/H=1 alpha_c=90 (theta=0) to'r 78x124x32 = 309504 katak, d=H/8
+it     1  res 1.876e-01 (cont 1.9e-01, mom 2.5e-04)  |u|max 8.917  2s
+it   100  res 2.578e-03 (cont 2.6e-03, mom 1.4e-04)  |u|max 8.479  22s
+it   200  res 1.073e-03 (cont 1.1e-03, mom 1.1e-04)  |u|max 8.497  43s
+it   300  res 5.176e-04 (cont 5.2e-04, mom 7.9e-05)  |u|max 8.486  66s
+it   400  res 4.331e-04 (cont 4.3e-04, mom 5.8e-05)  |u|max 8.495  89s
+it   500  res 1.647e-04 (cont 1.6e-04, mom 1.8e-05)  |u|max 8.493  112s
+it   600  res 2.581e-05 (cont 2.6e-05, mom 3.6e-06)  |u|max 8.494  134s
+it   700  res 4.276e-06 (cont 4.3e-06, mom 7.0e-07)  |u|max 8.494  156s
+it   800  res 1.181e-06 (cont 1.2e-06, mom 1.8e-07)  |u|max 8.494  178s
+Yaqinlashdi: it=820, cont=9.96e-07, 183s
+{
+ "wh": 1.0,
+ "alpha_c": 90.0,
+ "theta": 0.0,
+ "res": 8,
+ "cells": 309504,
+ "sct": 0.7,
+ "turb_model": "std",
+ "flow_iters": 820,
+ "flow_time_s": 182.58186030387878,
+ "final_res": 9.958843263202265e-07,
+ "scalar_info": {
+  "iters": 908,
+  "change": 3.866095981331421e-13,
+  "balance": 9.909391825620637e-10,
+  "stop": "converged"
+ },
+ "scalar_time_s": 26.48738980293274,
+ "xA_over_H": 0.0625,
+ "xB_over_H": 0.0625,
+ "wall_A": {
+  "n": 700,
+  "FAC2": 0.94,
+  "FB": -0.054660649580763825,
+  "NMSE": 0.16804903517789713,
+  "R": 0.9192258587670366,
+  "obs_mean": 19.689952497267143,
+  "pred_mean": 20.796459280757706
+ },
+ "wall_B": {
+  "n": 700,
+  "FAC2": 0.86,
+  "FB": -0.4047524621385343,
+  "NMSE": 0.4460579572530823,
+  "R": 0.9607212274235962,
+  "obs_mean": 5.34734920206366,
+  "pred_mean": 8.060850027586012
+ },
+ "both_walls": {
+  "n": 1400,
+  "FAC2": 0.9,
+  "FB": -0.1417584258459144,
+  "NMSE": 0.24370597362474053,
+  "R": 0.9095138169570685,
+  "obs_mean": 12.518650849665402,
+  "pred_mean": 14.42865465417186
+ }
+}
+Tayyor: a90_r8 (210 s)

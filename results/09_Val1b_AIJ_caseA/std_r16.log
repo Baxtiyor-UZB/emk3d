@@ -1,0 +1,49 @@
+AIJ Case A (1:1:2), turb=std: to'r 149x130x89 = 1723930 katak, d = b/16
+it     1  res 1.072e-02 (cont 1.1e-02, mom 5.0e-05)  |u|max 12.884  3s
+it   100  res 2.620e-04 (cont 2.6e-04, mom 2.3e-05)  |u|max 7.675  57s
+it   200  res 1.679e-04 (cont 1.7e-04, mom 1.4e-05)  |u|max 7.675  116s
+it   300  res 6.659e-05 (cont 6.7e-05, mom 8.7e-06)  |u|max 7.675  176s
+it   400  res 6.399e-05 (cont 6.4e-05, mom 5.7e-06)  |u|max 7.675  237s
+it   500  res 4.378e-05 (cont 4.4e-05, mom 3.7e-06)  |u|max 7.675  299s
+it   600  res 3.371e-05 (cont 3.4e-05, mom 2.4e-06)  |u|max 7.675  364s
+it   700  res 1.564e-05 (cont 1.6e-05, mom 1.6e-06)  |u|max 7.675  431s
+it   800  res 1.407e-05 (cont 1.4e-05, mom 1.2e-06)  |u|max 7.675  496s
+it   900  res 8.544e-06 (cont 8.5e-06, mom 9.5e-07)  |u|max 7.675  563s
+it  1000  res 9.185e-06 (cont 9.2e-06, mom 7.5e-07)  |u|max 7.675  630s
+it  1100  res 5.631e-06 (cont 5.6e-06, mom 5.6e-07)  |u|max 7.675  695s
+it  1200  res 4.655e-06 (cont 4.7e-06, mom 4.1e-07)  |u|max 7.675  757s
+it  1300  res 5.483e-06 (cont 5.5e-06, mom 3.1e-07)  |u|max 7.675  822s
+it  1400  res 3.593e-06 (cont 3.6e-06, mom 2.3e-07)  |u|max 7.675  888s
+it  1500  res 2.644e-06 (cont 2.6e-06, mom 1.7e-07)  |u|max 7.675  955s
+it  1600  res 2.239e-06 (cont 2.2e-06, mom 1.3e-07)  |u|max 7.675  1021s
+it  1700  res 2.221e-06 (cont 2.2e-06, mom 9.6e-08)  |u|max 7.675  1089s
+Yaqinlashdi: it=1726, cont=9.92e-07, 1107s
+{
+ "res": 16,
+ "turb": "std",
+ "cells": 1723930,
+ "UH": 4.491,
+ "iters": 1726,
+ "flow_time_s": 1106.6546199321747,
+ "final_res": 9.918382658685696e-07,
+ "n_points": 186,
+ "n_inside_or_nan": 0,
+ "W_abs": 0.22455,
+ "D": 0.25,
+ "hit_u": 0.7150537634408602,
+ "R_u": 0.9465163860269714,
+ "hit_v": 0.8763440860215054,
+ "R_v": 0.959746126899673,
+ "hit_w": 0.8548387096774194,
+ "R_w": 0.8275267242904399,
+ "hit_Umag": 0.7580645161290323,
+ "FAC2_k": 0.7741935483870968,
+ "R_k": 0.30268347344400215,
+ "k_mean_obs_pred": [
+  1.1273763440860216,
+  1.0391668647171597
+ ],
+ "XR_over_b_obs_points": 1.3189377682403434,
+ "XR_over_b_model": 2.955630227710343
+}
+Tayyor: std_r16 (1107 s)

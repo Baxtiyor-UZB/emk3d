@@ -1,0 +1,49 @@
+AIJ Case A (1:1:2), turb=kl: to'r 149x130x89 = 1723930 katak, d = b/16
+it     1  res 1.072e-02 (cont 1.1e-02, mom 5.0e-05)  |u|max 12.884  3s
+it   100  res 2.648e-04 (cont 2.6e-04, mom 2.3e-05)  |u|max 7.675  57s
+it   200  res 1.600e-04 (cont 1.6e-04, mom 1.4e-05)  |u|max 7.675  106s
+it   300  res 6.514e-05 (cont 6.5e-05, mom 8.7e-06)  |u|max 7.675  157s
+it   400  res 8.246e-05 (cont 8.2e-05, mom 5.8e-06)  |u|max 7.675  207s
+it   500  res 4.742e-05 (cont 4.7e-05, mom 3.7e-06)  |u|max 7.675  258s
+it   600  res 2.665e-05 (cont 2.7e-05, mom 2.4e-06)  |u|max 7.675  311s
+it   700  res 1.900e-05 (cont 1.9e-05, mom 1.6e-06)  |u|max 7.675  366s
+it   800  res 2.120e-05 (cont 2.1e-05, mom 1.2e-06)  |u|max 7.675  428s
+it   900  res 1.282e-05 (cont 1.3e-05, mom 9.2e-07)  |u|max 7.675  493s
+it  1000  res 9.445e-06 (cont 9.4e-06, mom 7.2e-07)  |u|max 7.675  560s
+it  1100  res 6.678e-06 (cont 6.7e-06, mom 5.5e-07)  |u|max 7.675  626s
+it  1200  res 4.034e-06 (cont 4.0e-06, mom 4.0e-07)  |u|max 7.675  689s
+it  1300  res 3.989e-06 (cont 4.0e-06, mom 2.9e-07)  |u|max 7.675  751s
+it  1400  res 2.951e-06 (cont 3.0e-06, mom 2.1e-07)  |u|max 7.675  816s
+it  1500  res 2.987e-06 (cont 3.0e-06, mom 1.6e-07)  |u|max 7.675  881s
+it  1600  res 1.667e-06 (cont 1.7e-06, mom 1.3e-07)  |u|max 7.675  945s
+it  1700  res 2.350e-06 (cont 2.3e-06, mom 1.0e-07)  |u|max 7.675  1010s
+Yaqinlashdi: it=1744, cont=8.50e-07, 1039s
+{
+ "res": 16,
+ "turb": "kl",
+ "cells": 1723930,
+ "UH": 4.491,
+ "iters": 1744,
+ "flow_time_s": 1038.7382335662842,
+ "final_res": 8.496765865866759e-07,
+ "n_points": 186,
+ "n_inside_or_nan": 0,
+ "W_abs": 0.22455,
+ "D": 0.25,
+ "hit_u": 0.6774193548387096,
+ "R_u": 0.9424575693681932,
+ "hit_v": 0.8172043010752689,
+ "R_v": 0.9460249702566135,
+ "hit_w": 0.7526881720430108,
+ "R_w": 0.8036657915585934,
+ "hit_Umag": 0.7204301075268817,
+ "FAC2_k": 0.7258064516129032,
+ "R_k": 0.6900382377105926,
+ "k_mean_obs_pred": [
+  1.1273763440860216,
+  0.7263769591118643
+ ],
+ "XR_over_b_obs_points": 1.3189377682403434,
+ "XR_over_b_model": 3.4825290569443923
+}
+Tayyor: kl_r16 (1039 s)

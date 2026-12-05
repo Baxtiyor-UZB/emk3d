@@ -1,0 +1,91 @@
+CODASC W/H=1 alpha_c=90 (theta=0) to'r 175x332x72 = 4183200 katak, d=H/24
+it     1  res 1.688e-01 (cont 1.7e-01, mom 4.9e-05)  |u|max 22.413  10s
+it   100  res 1.161e-03 (cont 1.2e-03, mom 5.9e-05)  |u|max 8.425  134s
+it   200  res 3.858e-04 (cont 3.9e-04, mom 4.0e-05)  |u|max 8.458  248s
+it   300  res 2.764e-04 (cont 2.8e-04, mom 3.4e-05)  |u|max 8.478  360s
+it   400  res 2.521e-04 (cont 2.5e-04, mom 3.0e-05)  |u|max 8.485  470s
+it   500  res 3.410e-04 (cont 3.4e-04, mom 2.6e-05)  |u|max 8.479  573s
+it   600  res 2.908e-04 (cont 2.9e-04, mom 2.4e-05)  |u|max 8.481  678s
+it   700  res 2.084e-04 (cont 2.1e-04, mom 2.1e-05)  |u|max 8.483  800s
+it   800  res 2.093e-04 (cont 2.1e-04, mom 1.9e-05)  |u|max 8.486  914s
+it   900  res 1.724e-04 (cont 1.7e-04, mom 1.8e-05)  |u|max 8.489  1035s
+it  1000  res 1.476e-04 (cont 1.5e-04, mom 1.7e-05)  |u|max 8.490  1144s
+it  1100  res 1.494e-04 (cont 1.5e-04, mom 1.7e-05)  |u|max 8.491  1256s
+it  1200  res 1.795e-04 (cont 1.8e-04, mom 1.6e-05)  |u|max 8.491  1365s
+it  1300  res 1.641e-04 (cont 1.6e-04, mom 1.6e-05)  |u|max 8.490  1469s
+it  1400  res 8.603e-05 (cont 8.6e-05, mom 1.4e-05)  |u|max 8.489  1557s
+it  1500  res 9.857e-05 (cont 9.9e-05, mom 1.3e-05)  |u|max 8.489  1660s
+it  1600  res 6.787e-05 (cont 6.8e-05, mom 1.1e-05)  |u|max 8.489  1775s
+it  1700  res 8.775e-05 (cont 8.8e-05, mom 1.0e-05)  |u|max 8.490  1899s
+it  1800  res 7.288e-05 (cont 7.3e-05, mom 9.4e-06)  |u|max 8.492  2012s
+it  1900  res 6.381e-05 (cont 6.4e-05, mom 8.6e-06)  |u|max 8.493  2123s
+it  2000  res 7.065e-05 (cont 7.1e-05, mom 7.8e-06)  |u|max 8.494  2232s
+it  2100  res 6.442e-05 (cont 6.4e-05, mom 7.2e-06)  |u|max 8.494  2342s
+it  2200  res 5.883e-05 (cont 5.9e-05, mom 6.7e-06)  |u|max 8.494  2453s
+it  2300  res 5.070e-05 (cont 5.1e-05, mom 6.2e-06)  |u|max 8.494  2566s
+it  2400  res 5.669e-05 (cont 5.7e-05, mom 5.7e-06)  |u|max 8.493  2679s
+it  2500  res 4.083e-05 (cont 4.1e-05, mom 5.2e-06)  |u|max 8.493  2790s
+it  2600  res 5.361e-05 (cont 5.4e-05, mom 4.6e-06)  |u|max 8.493  2902s
+it  2700  res 5.637e-05 (cont 5.6e-05, mom 4.0e-06)  |u|max 8.493  3014s
+it  2800  res 2.867e-05 (cont 2.9e-05, mom 3.4e-06)  |u|max 8.493  3123s
+it  2900  res 2.630e-05 (cont 2.6e-05, mom 2.8e-06)  |u|max 8.493  3224s
+it  3000  res 1.569e-05 (cont 1.6e-05, mom 2.3e-06)  |u|max 8.493  3307s
+it  3100  res 1.478e-05 (cont 1.5e-05, mom 1.8e-06)  |u|max 8.493  3367s
+it  3200  res 1.296e-05 (cont 1.3e-05, mom 1.4e-06)  |u|max 8.493  3431s
+it  3300  res 1.331e-05 (cont 1.3e-05, mom 1.1e-06)  |u|max 8.493  3497s
+it  3400  res 6.194e-06 (cont 6.2e-06, mom 9.0e-07)  |u|max 8.493  3565s
+it  3500  res 5.571e-06 (cont 5.6e-06, mom 6.9e-07)  |u|max 8.493  3633s
+it  3600  res 5.582e-06 (cont 5.6e-06, mom 5.2e-07)  |u|max 8.493  3703s
+it  3700  res 4.834e-06 (cont 4.8e-06, mom 4.1e-07)  |u|max 8.493  3780s
+it  3800  res 3.119e-06 (cont 3.1e-06, mom 3.1e-07)  |u|max 8.493  3848s
+it  3900  res 1.520e-06 (cont 1.5e-06, mom 2.3e-07)  |u|max 8.493  3913s
+Yaqinlashdi: it=3980, cont=9.45e-07, 3963s
+{
+ "wh": 1.0,
+ "alpha_c": 90.0,
+ "theta": 0.0,
+ "res": 24,
+ "cells": 4183200,
+ "sct": 0.7,
+ "turb_model": "std",
+ "flow_iters": 3980,
+ "flow_time_s": 3963.2882096767426,
+ "final_res": 9.453804389696683e-07,
+ "scalar_info": {
+  "iters": 6947,
+  "change": 2.4143774512387054e-14,
+  "balance": 9.98565859629726e-10,
+  "stop": "converged"
+ },
+ "scalar_time_s": 416.6758940219879,
+ "xA_over_H": 0.020833333333333353,
+ "xB_over_H": 0.020833333333333353,
+ "wall_A": {
+  "n": 700,
+  "FAC2": 0.8742857142857143,
+  "FB": -0.3027185192894728,
+  "NMSE": 0.49157915571958566,
+  "R": 0.9102906963192822,
+  "obs_mean": 19.689952497267143,
+  "pred_mean": 26.713552686856836
+ },
+ "wall_B": {
+  "n": 700,
+  "FAC2": 0.8857142857142857,
+  "FB": -0.2308540677368367,
+  "NMSE": 0.27799649886322064,
+  "R": 0.964204690035971,
+  "obs_mean": 5.34734920206366,
+  "pred_mean": 6.742889606496613
+ },
+ "both_walls": {
+  "n": 1400,
+  "FAC2": 0.88,
+  "FB": -0.2878646507932751,
+  "NMSE": 0.6412839009524829,
+  "R": 0.9209702634665817,
+  "obs_mean": 12.518650849665402,
+  "pred_mean": 16.728221146676724
+ }
+}
+Tayyor: a90_r24_full (4384 s)

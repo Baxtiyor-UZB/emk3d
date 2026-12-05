@@ -1,0 +1,18 @@
+{
+ "res": 8,
+ "theta": 0.0,
+ "cells": 103518,
+ "flow_iters": 423,
+ "scalar_time_s": 35.23187470436096,
+ "balance_rel": 9.921908850074601e-10,
+ "scalar_info": {
+  "iters": 408,
+  "change": 1.08050805893759e-13,
+  "balance": 9.921908850074601e-10,
+  "stop": "converged"
+ },
+ "c_min": 0.0,
+ "c_max": 2875.029774231965,
+ "neg_cells": 0,
+ "c_sum_V": 0.6420581542769384
+}

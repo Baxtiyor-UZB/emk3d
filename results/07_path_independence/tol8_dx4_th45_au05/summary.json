@@ -1,0 +1,26 @@
+{
+ "th45": {
+  "theta": 45.0,
+  "bc": {
+   "zm": "wall",
+   "zp": "symmetry",
+   "xm": "inlet",
+   "xp": "outlet",
+   "ym": "inlet",
+   "yp": "outlet"
+  },
+  "iters": 2728,
+  "flow_time_s": 1246.6806826591492,
+  "final_res": 9.999825659164569e-09,
+  "scalar_balance": 9.6091457013614e-10,
+  "scalar_info": {
+   "iters": 563,
+   "change": 1.4970450802972203e-14,
+   "balance": 9.6091457013614e-10,
+   "stop": "converged"
+  },
+  "c_ground_max": 0.034881991030438264,
+  "neg_cells": 0,
+  "umax": 6.174993289312409
+ }
+}

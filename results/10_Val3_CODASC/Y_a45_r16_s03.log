@@ -1,0 +1,70 @@
+CODASC W/H=1 alpha_c=45 (theta=45) to'r 128x240x53 = 1628160 katak, d=H/16
+it     1  res 6.979e-02 (cont 7.0e-02, mom 4.3e-05)  |u|max 20.286  4s
+it   100  res 4.824e-04 (cont 4.8e-04, mom 5.0e-05)  |u|max 6.354  74s
+it   200  res 2.191e-04 (cont 2.2e-04, mom 3.6e-05)  |u|max 6.010  139s
+it   300  res 2.083e-04 (cont 2.1e-04, mom 3.0e-05)  |u|max 6.029  210s
+it   400  res 1.808e-04 (cont 1.8e-04, mom 2.5e-05)  |u|max 6.032  280s
+it   500  res 1.824e-04 (cont 1.8e-04, mom 2.1e-05)  |u|max 6.036  350s
+it   600  res 2.146e-04 (cont 2.1e-04, mom 1.9e-05)  |u|max 6.043  420s
+it   700  res 2.105e-04 (cont 2.1e-04, mom 1.5e-05)  |u|max 6.047  492s
+it   800  res 1.381e-04 (cont 1.4e-04, mom 1.0e-05)  |u|max 6.047  568s
+it   900  res 8.295e-05 (cont 8.3e-05, mom 7.0e-06)  |u|max 6.047  638s
+it  1000  res 7.554e-05 (cont 7.6e-05, mom 4.2e-06)  |u|max 6.046  702s
+it  1100  res 4.227e-05 (cont 4.2e-05, mom 2.1e-06)  |u|max 6.046  766s
+it  1200  res 1.871e-05 (cont 1.9e-05, mom 1.0e-06)  |u|max 6.046  838s
+it  1300  res 8.080e-06 (cont 8.1e-06, mom 6.4e-07)  |u|max 6.046  907s
+it  1400  res 6.149e-06 (cont 6.1e-06, mom 4.3e-07)  |u|max 6.046  971s
+it  1500  res 7.013e-06 (cont 7.0e-06, mom 2.6e-07)  |u|max 6.046  1033s
+it  1600  res 3.456e-06 (cont 3.5e-06, mom 1.8e-07)  |u|max 6.046  1095s
+it  1700  res 1.948e-06 (cont 1.9e-06, mom 1.2e-07)  |u|max 6.046  1158s
+it  1800  res 1.276e-06 (cont 1.3e-06, mom 8.7e-08)  |u|max 6.046  1220s
+Yaqinlashdi: it=1815, cont=9.99e-07, 1229s
+{
+ "wh": 1.0,
+ "alpha_c": 45.0,
+ "theta": 45.0,
+ "res": 16,
+ "cells": 1628160,
+ "sct": 0.3,
+ "turb_model": "std",
+ "flow_iters": 1815,
+ "flow_time_s": 1229.3120684623718,
+ "final_res": 9.985386639839126e-07,
+ "scalar_info": {
+  "iters": 1758,
+  "change": 1.854232107215491e-13,
+  "balance": 9.991550666754526e-10,
+  "stop": "converged"
+ },
+ "scalar_time_s": 223.95560121536255,
+ "xA_over_H": 0.03125000000000003,
+ "xB_over_H": 0.03125000000000003,
+ "wall_A": {
+  "n": 700,
+  "FAC2": 0.6371428571428571,
+  "FB": 0.4346608355177787,
+  "NMSE": 0.28351080232738957,
+  "R": 0.9145717134955939,
+  "obs_mean": 18.353346728198147,
+  "pred_mean": 11.800088132957692
+ },
+ "wall_B": {
+  "n": 700,
+  "FAC2": 0.38857142857142857,
+  "FB": 0.6640980330948456,
+  "NMSE": 1.082179053520812,
+  "R": 0.7994152828555745,
+  "obs_mean": 3.7016357924149452,
+  "pred_mean": 1.8561713849955743
+ },
+ "both_walls": {
+  "n": 1400,
+  "FAC2": 0.5128571428571429,
+  "FB": 0.47036857433239787,
+  "NMSE": 0.45709411926496973,
+  "R": 0.9018869975057131,
+  "obs_mean": 11.027491260306546,
+  "pred_mean": 6.828129758976633
+ }
+}
+Tayyor: Y_a45_r16_s03 (1455 s)

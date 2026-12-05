@@ -1,0 +1,129 @@
+{
+ "th225": {
+  "theta": 225.0,
+  "bc": {
+   "zm": "wall",
+   "zp": "symmetry",
+   "xm": "outlet",
+   "xp": "inlet",
+   "ym": "outlet",
+   "yp": "inlet"
+  },
+  "iters": 1500,
+  "flow_time_s": 179.77421236038208,
+  "final_res": 1.111825018697451e-05,
+  "scalar_balance": 9.855562064680454e-10,
+  "scalar_info": {
+   "iters": 711,
+   "change": 6.314698705069017e-13,
+   "balance": 9.8636871110804e-10,
+   "stop": "converged"
+  },
+  "roads": {
+   "total_emission_ug_s": 1222180.7967462298,
+   "lost_in_buildings_ug_s": 0.0,
+   "source_cells": 2321
+  },
+  "pedestrian": {
+   "z": 2.0,
+   "c_mean": 42.076046042517696,
+   "c_p95": 221.97126095297497,
+   "c_p99": 320.10978006195137,
+   "c_max": 534.0233916370767,
+   "U_mean": 1.3714277296824922
+  },
+  "ground": "rough",
+  "turb": "ske",
+  "basis": {
+   "markaziy": {
+    "weights": {
+     "R0": 0.78,
+     "R1": 0.78,
+     "Q0_150": 0.24,
+     "Q150_200": 0.24
+    },
+    "total_ug_s": 1137780.6396391029,
+    "balance": 9.908123479426169e-10,
+    "scalar_info": {
+     "iters": 513,
+     "change": 3.680242647682536e-12,
+     "balance": 9.908123479426169e-10,
+     "stop": "converged"
+    },
+    "neg_cells": 0
+   },
+   "markaziy_L150": {
+    "weights": {
+     "R0": 0.78,
+     "R1": 0.78,
+     "Q0_150": 0.24
+    },
+    "total_ug_s": 1097238.132687477,
+    "balance": -9.6386047412715e-10,
+    "scalar_info": {
+     "iters": 670,
+     "change": 6.344455202823467e-13,
+     "balance": -9.638608266138667e-10,
+     "stop": "converged"
+    },
+    "neg_cells": 0
+   },
+   "markaziy_L250": {
+    "weights": {
+     "R0": 0.78,
+     "R1": 0.78,
+     "Q0_150": 0.24,
+     "Q150_200": 0.24,
+     "Q200_250": 0.24
+    },
+    "total_ug_s": 1163929.278896898,
+    "balance": 9.796406055415248e-10,
+    "scalar_info": {
+     "iters": 678,
+     "change": 6.314320404795227e-13,
+     "balance": 9.796406055415248e-10,
+     "stop": "converged"
+    },
+    "neg_cells": 0
+   },
+   "past": {
+    "weights": {
+     "R0": 0.27,
+     "R1": 0.27,
+     "Q0_150": 0.14
+    },
+    "total_ug_s": 413952.13000289694,
+    "balance": -9.81414281462556e-10,
+    "scalar_info": {
+     "iters": 735,
+     "change": 7.309067886196244e-13,
+     "balance": -9.814139310942656e-10,
+     "stop": "converged"
+    },
+    "neg_cells": 0
+   },
+   "yuqori": {
+    "weights": {
+     "R0": 1.6,
+     "R1": 1.6,
+     "Q0_150": 0.32,
+     "Q150_200": 0.32,
+     "Q200_250": 0.32
+    },
+    "total_ug_s": 2236326.9513739916,
+    "balance": 9.863687111080403e-10,
+    "scalar_info": {
+     "iters": 711,
+     "change": 6.314698705069017e-13,
+     "balance": 9.8636871110804e-10,
+     "stop": "converged"
+    },
+    "neg_cells": 0
+   }
+  },
+  "basis_q": 1000.0,
+  "c_ground_max": 534.0233916370767,
+  "neg_cells": 0,
+  "umax": 6.296730214277724
+ }
+}

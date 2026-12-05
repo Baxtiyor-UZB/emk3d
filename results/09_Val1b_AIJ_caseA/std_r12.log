@@ -1,0 +1,43 @@
+AIJ Case A (1:1:2), turb=std: to'r 121x104x70 = 880880 katak, d = b/12
+it     1  res 1.099e-02 (cont 1.1e-02, mom 8.2e-05)  |u|max 10.362  3s
+it   100  res 2.238e-04 (cont 2.2e-04, mom 3.1e-05)  |u|max 7.670  64s
+it   200  res 9.122e-05 (cont 9.1e-05, mom 1.4e-05)  |u|max 7.670  130s
+it   300  res 5.299e-05 (cont 5.3e-05, mom 6.7e-06)  |u|max 7.670  198s
+it   400  res 2.691e-05 (cont 2.7e-05, mom 3.2e-06)  |u|max 7.670  281s
+it   500  res 1.675e-05 (cont 1.7e-05, mom 1.8e-06)  |u|max 7.670  365s
+it   600  res 8.765e-06 (cont 8.8e-06, mom 1.2e-06)  |u|max 7.670  450s
+it   700  res 7.165e-06 (cont 7.2e-06, mom 7.1e-07)  |u|max 7.670  532s
+it   800  res 2.785e-06 (cont 2.8e-06, mom 4.1e-07)  |u|max 7.670  614s
+it   900  res 2.745e-06 (cont 2.7e-06, mom 2.5e-07)  |u|max 7.670  661s
+it  1000  res 1.896e-06 (cont 1.9e-06, mom 1.5e-07)  |u|max 7.670  702s
+it  1100  res 1.646e-06 (cont 1.6e-06, mom 8.2e-08)  |u|max 7.670  743s
+Yaqinlashdi: it=1160, cont=9.64e-07, 769s
+{
+ "res": 12,
+ "turb": "std",
+ "cells": 880880,
+ "UH": 4.491,
+ "iters": 1160,
+ "flow_time_s": 768.5348627567291,
+ "final_res": 9.639059510911338e-07,
+ "n_points": 186,
+ "n_inside_or_nan": 0,
+ "W_abs": 0.22455,
+ "D": 0.25,
+ "hit_u": 0.7043010752688172,
+ "R_u": 0.9407569979911753,
+ "hit_v": 0.8709677419354839,
+ "R_v": 0.9518160851402555,
+ "hit_w": 0.8118279569892473,
+ "R_w": 0.820578380430416,
+ "hit_Umag": 0.7419354838709677,
+ "FAC2_k": 0.7419354838709677,
+ "R_k": 0.28361499133544493,
+ "k_mean_obs_pred": [
+  1.1273763440860216,
+  0.9897947763092813
+ ],
+ "XR_over_b_obs_points": 1.3189377682403434,
+ "XR_over_b_model": 3.0320213198426327
+}
+Tayyor: std_r12 (769 s)

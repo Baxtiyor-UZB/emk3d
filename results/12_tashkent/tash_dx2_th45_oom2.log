@@ -1,0 +1,140 @@
+To'r 340x340x54 = 6242400 katak; binolar 103810 katak (15.0 % maydon)
+it     1  res 9.452e-02 (cont 9.5e-02, mom 3.6e-06)  |u|max 34.532  17s
+it    50  res 1.838e-03 (cont 1.8e-03, mom 6.2e-06)  |u|max 6.714  111s
+it   100  res 1.013e-03 (cont 1.0e-03, mom 5.2e-06)  |u|max 6.363  206s
+it   150  res 6.839e-04 (cont 6.8e-04, mom 4.7e-06)  |u|max 6.078  286s
+it   200  res 5.133e-04 (cont 5.1e-04, mom 4.4e-06)  |u|max 5.868  351s
+it   250  res 4.156e-04 (cont 4.2e-04, mom 4.1e-06)  |u|max 5.724  432s
+it   300  res 3.295e-04 (cont 3.3e-04, mom 3.8e-06)  |u|max 5.629  497s
+it   350  res 2.570e-04 (cont 2.6e-04, mom 3.6e-06)  |u|max 5.554  562s
+it   400  res 2.079e-04 (cont 2.1e-04, mom 3.4e-06)  |u|max 5.490  627s
+it   450  res 1.714e-04 (cont 1.7e-04, mom 3.2e-06)  |u|max 5.433  693s
+it   500  res 1.488e-04 (cont 1.5e-04, mom 3.1e-06)  |u|max 5.383  758s
+it   550  res 1.247e-04 (cont 1.2e-04, mom 3.0e-06)  |u|max 5.337  825s
+it   600  res 1.090e-04 (cont 1.1e-04, mom 2.9e-06)  |u|max 5.293  907s
+it   650  res 9.461e-05 (cont 9.5e-05, mom 2.8e-06)  |u|max 5.253  974s
+it   700  res 7.933e-05 (cont 7.9e-05, mom 2.7e-06)  |u|max 5.219  1041s
+it   750  res 6.766e-05 (cont 6.8e-05, mom 2.6e-06)  |u|max 5.192  1107s
+it   800  res 5.966e-05 (cont 6.0e-05, mom 2.5e-06)  |u|max 5.172  1171s
+it   850  res 5.250e-05 (cont 5.3e-05, mom 2.4e-06)  |u|max 5.154  1235s
+it   900  res 4.660e-05 (cont 4.7e-05, mom 2.3e-06)  |u|max 5.137  1300s
+it   950  res 4.034e-05 (cont 4.0e-05, mom 2.3e-06)  |u|max 5.120  1361s
+it  1000  res 3.551e-05 (cont 3.6e-05, mom 2.2e-06)  |u|max 5.106  1421s
+it  1050  res 3.202e-05 (cont 3.2e-05, mom 2.1e-06)  |u|max 5.094  1480s
+it  1100  res 2.847e-05 (cont 2.8e-05, mom 2.1e-06)  |u|max 5.086  1539s
+it  1150  res 2.610e-05 (cont 2.6e-05, mom 2.0e-06)  |u|max 5.081  1598s
+it  1200  res 2.403e-05 (cont 2.4e-05, mom 2.0e-06)  |u|max 5.079  1658s
+it  1250  res 2.280e-05 (cont 2.3e-05, mom 1.9e-06)  |u|max 5.078  1716s
+it  1300  res 2.175e-05 (cont 2.2e-05, mom 1.9e-06)  |u|max 5.079  1774s
+it  1350  res 2.104e-05 (cont 2.1e-05, mom 1.9e-06)  |u|max 5.080  1833s
+it  1400  res 2.011e-05 (cont 2.0e-05, mom 1.8e-06)  |u|max 5.081  1891s
+it  1450  res 1.914e-05 (cont 1.9e-05, mom 1.8e-06)  |u|max 5.082  1949s
+it  1500  res 1.817e-05 (cont 1.8e-05, mom 1.8e-06)  |u|max 5.082  2004s
+it  1550  res 1.697e-05 (cont 1.7e-05, mom 1.7e-06)  |u|max 5.080  2060s
+it  1600  res 1.562e-05 (cont 1.6e-05, mom 1.7e-06)  |u|max 5.078  2118s
+it  1650  res 1.436e-05 (cont 1.4e-05, mom 1.6e-06)  |u|max 5.075  2176s
+it  1700  res 1.343e-05 (cont 1.3e-05, mom 1.6e-06)  |u|max 5.071  2235s
+it  1750  res 1.289e-05 (cont 1.3e-05, mom 1.6e-06)  |u|max 5.066  2293s
+it  1800  res 1.217e-05 (cont 1.2e-05, mom 1.5e-06)  |u|max 5.061  2352s
+it  1850  res 1.154e-05 (cont 1.2e-05, mom 1.5e-06)  |u|max 5.056  2411s
+it  1900  res 1.157e-05 (cont 1.2e-05, mom 1.5e-06)  |u|max 5.052  2469s
+it  1950  res 1.165e-05 (cont 1.2e-05, mom 1.5e-06)  |u|max 5.048  2527s
+it  2000  res 1.146e-05 (cont 1.1e-05, mom 1.4e-06)  |u|max 5.046  2585s
+it  2050  res 1.091e-05 (cont 1.1e-05, mom 1.4e-06)  |u|max 5.044  2640s
+it  2100  res 1.051e-05 (cont 1.1e-05, mom 1.4e-06)  |u|max 5.043  2694s
+it  2150  res 1.002e-05 (cont 1.0e-05, mom 1.3e-06)  |u|max 5.042  2751s
+it  2200  res 9.324e-06 (cont 9.3e-06, mom 1.3e-06)  |u|max 5.042  2809s
+it  2250  res 8.721e-06 (cont 8.7e-06, mom 1.3e-06)  |u|max 5.042  2866s
+it  2300  res 8.203e-06 (cont 8.2e-06, mom 1.3e-06)  |u|max 5.043  2924s
+it  2350  res 7.611e-06 (cont 7.6e-06, mom 1.3e-06)  |u|max 5.042  2982s
+it  2400  res 7.241e-06 (cont 7.2e-06, mom 1.2e-06)  |u|max 5.042  3040s
+it  2450  res 7.209e-06 (cont 7.2e-06, mom 1.2e-06)  |u|max 5.041  3098s
+it  2500  res 6.897e-06 (cont 6.9e-06, mom 1.2e-06)  |u|max 5.039  3155s
+it  2550  res 6.670e-06 (cont 6.7e-06, mom 1.2e-06)  |u|max 5.037  3212s
+it  2600  res 6.473e-06 (cont 6.5e-06, mom 1.1e-06)  |u|max 5.035  3284s
+it  2650  res 6.433e-06 (cont 6.4e-06, mom 1.1e-06)  |u|max 5.032  3338s
+it  2700  res 5.863e-06 (cont 5.9e-06, mom 1.1e-06)  |u|max 5.029  3393s
+it  2750  res 5.662e-06 (cont 5.7e-06, mom 1.1e-06)  |u|max 5.026  3447s
+it  2800  res 5.599e-06 (cont 5.6e-06, mom 1.0e-06)  |u|max 5.023  3503s
+it  2850  res 5.394e-06 (cont 5.4e-06, mom 1.0e-06)  |u|max 5.021  3558s
+it  2900  res 5.204e-06 (cont 5.2e-06, mom 1.0e-06)  |u|max 5.020  3612s
+it  2950  res 5.057e-06 (cont 5.1e-06, mom 9.9e-07)  |u|max 5.019  3664s
+it  3000  res 5.097e-06 (cont 5.1e-06, mom 9.6e-07)  |u|max 5.018  3721s
+it  3050  res 4.778e-06 (cont 4.8e-06, mom 9.4e-07)  |u|max 5.018  3787s
+it  3100  res 4.776e-06 (cont 4.8e-06, mom 9.2e-07)  |u|max 5.019  3855s
+it  3150  res 4.683e-06 (cont 4.7e-06, mom 9.1e-07)  |u|max 5.019  3923s
+it  3200  res 4.706e-06 (cont 4.7e-06, mom 8.9e-07)  |u|max 5.020  3991s
+it  3250  res 4.435e-06 (cont 4.4e-06, mom 8.7e-07)  |u|max 5.021  4060s
+it  3300  res 4.264e-06 (cont 4.3e-06, mom 8.5e-07)  |u|max 5.022  4129s
+it  3350  res 4.287e-06 (cont 4.3e-06, mom 8.3e-07)  |u|max 5.022  4197s
+it  3400  res 4.177e-06 (cont 4.2e-06, mom 8.1e-07)  |u|max 5.022  4267s
+it  3450  res 4.201e-06 (cont 4.2e-06, mom 8.0e-07)  |u|max 5.021  4336s
+it  3500  res 4.138e-06 (cont 4.1e-06, mom 7.8e-07)  |u|max 5.020  4405s
+it  3550  res 4.184e-06 (cont 4.2e-06, mom 7.6e-07)  |u|max 5.019  4475s
+it  3600  res 3.893e-06 (cont 3.9e-06, mom 7.4e-07)  |u|max 5.018  4544s
+it  3650  res 3.790e-06 (cont 3.8e-06, mom 7.3e-07)  |u|max 5.016  4613s
+it  3700  res 3.724e-06 (cont 3.7e-06, mom 7.1e-07)  |u|max 5.014  4681s
+it  3750  res 3.594e-06 (cont 3.6e-06, mom 7.0e-07)  |u|max 5.013  4749s
+it  3800  res 3.485e-06 (cont 3.5e-06, mom 6.8e-07)  |u|max 5.012  4817s
+it  3850  res 3.379e-06 (cont 3.4e-06, mom 6.7e-07)  |u|max 5.011  4885s
+it  3900  res 3.516e-06 (cont 3.5e-06, mom 6.5e-07)  |u|max 5.011  4953s
+it  3950  res 3.242e-06 (cont 3.2e-06, mom 6.4e-07)  |u|max 5.011  5021s
+it  4000  res 3.235e-06 (cont 3.2e-06, mom 6.2e-07)  |u|max 5.011  5088s
+it  4050  res 3.175e-06 (cont 3.2e-06, mom 6.1e-07)  |u|max 5.012  5156s
+it  4100  res 3.164e-06 (cont 3.2e-06, mom 6.0e-07)  |u|max 5.012  5221s
+it  4150  res 3.062e-06 (cont 3.1e-06, mom 5.8e-07)  |u|max 5.013  5287s
+it  4200  res 2.942e-06 (cont 2.9e-06, mom 5.7e-07)  |u|max 5.014  5354s
+it  4250  res 3.000e-06 (cont 3.0e-06, mom 5.6e-07)  |u|max 5.014  5420s
+it  4300  res 2.786e-06 (cont 2.8e-06, mom 5.5e-07)  |u|max 5.015  5487s
+it  4350  res 2.778e-06 (cont 2.8e-06, mom 5.3e-07)  |u|max 5.015  5554s
+it  4400  res 2.799e-06 (cont 2.8e-06, mom 5.2e-07)  |u|max 5.015  5621s
+it  4450  res 2.864e-06 (cont 2.9e-06, mom 5.1e-07)  |u|max 5.015  5688s
+it  4500  res 2.670e-06 (cont 2.7e-06, mom 5.1e-07)  |u|max 5.014  5754s
+it  4550  res 2.583e-06 (cont 2.6e-06, mom 5.0e-07)  |u|max 5.013  5821s
+it  4600  res 2.676e-06 (cont 2.7e-06, mom 4.9e-07)  |u|max 5.012  5902s
+it  4650  res 2.473e-06 (cont 2.5e-06, mom 4.8e-07)  |u|max 5.011  5968s
+it  4700  res 2.386e-06 (cont 2.4e-06, mom 4.8e-07)  |u|max 5.010  6035s
+it  4750  res 2.334e-06 (cont 2.3e-06, mom 4.7e-07)  |u|max 5.010  6102s
+it  4800  res 2.441e-06 (cont 2.4e-06, mom 4.6e-07)  |u|max 5.009  6168s
+it  4850  res 2.253e-06 (cont 2.3e-06, mom 4.6e-07)  |u|max 5.009  6234s
+it  4900  res 2.289e-06 (cont 2.3e-06, mom 4.5e-07)  |u|max 5.009  6297s
+it  4950  res 2.361e-06 (cont 2.4e-06, mom 4.4e-07)  |u|max 5.009  6356s
+it  5000  res 2.292e-06 (cont 2.3e-06, mom 4.4e-07)  |u|max 5.010  6415s
+it  5050  res 2.237e-06 (cont 2.2e-06, mom 4.3e-07)  |u|max 5.010  6472s
+it  5100  res 2.167e-06 (cont 2.2e-06, mom 4.2e-07)  |u|max 5.011  6524s
+it  5150  res 2.269e-06 (cont 2.3e-06, mom 4.2e-07)  |u|max 5.011  6590s
+it  5200  res 2.043e-06 (cont 2.0e-06, mom 4.1e-07)  |u|max 5.012  6657s
+it  5250  res 2.115e-06 (cont 2.1e-06, mom 4.0e-07)  |u|max 5.012  6724s
+it  5300  res 2.167e-06 (cont 2.2e-06, mom 4.0e-07)  |u|max 5.012  6791s
+it  5350  res 2.174e-06 (cont 2.2e-06, mom 3.9e-07)  |u|max 5.012  6858s
+it  5400  res 2.091e-06 (cont 2.1e-06, mom 3.9e-07)  |u|max 5.012  6924s
+Traceback (most recent call last):
+  File "~/emc3d_ishlar/v09/emc3d/tests/demo_city.py", line 84, in <module>
+    s.run(iters=a.iters, tol=a.tol, alpha_u=a.alpha_u, alpha_p=a.alpha_p, ramp=100, log_every=50); tflow = time.time() - t0
+  File "~/emc3d_ishlar/v09/emc3d/core.py", line 770, in run
+    cont = self.iterate(au, ap, alpha_k)
+  File "~/emc3d_ishlar/v09/emc3d/core.py", line 713, in iterate
+    pc = self.solve_lin(aPp, (aE, aW, aN, aS, aT, aB), imb, self.xp.zeros((nx, ny, nz)), tol=1e-3, symmetric=True)
+  File "~/emc3d_ishlar/v09/emc3d/core.py", line 560, in solve_lin
+    x, info = self.gpu.solve(aP, nb, b, x0, tol, symmetric, key or ("p" if symmetric else "x"),
+  File "~/emc3d_ishlar/v09/emc3d/gpu.py", line 159, in solve
+    self.amg_refresh(A)
+  File "~/emc3d_ishlar/v09/emc3d/gpu.py", line 106, in amg_refresh
+    self.A_l.append((R @ AP).tocsr()); del AP
+  File "~/emc3d_env/lib/python3.10/site-packages/cupyx/scipy/sparse/_base.py", line 195, in __matmul__
+    return self._matmul_dispatch(other)
+  File "~/emc3d_env/lib/python3.10/site-packages/cupyx/scipy/sparse/_csr.py", line 206, in _matmul_dispatch
+    return self._as_csr_type(cusparse.spgemm(self, other))
+  File "~/emc3d_env/lib/python3.10/site-packages/cupyx/cusparse.py", line 2597, in spgemm
+    buff2 = _cupy.empty(buff2_size, _cupy.int8)
+  File "~/emc3d_env/lib/python3.10/site-packages/cupy/_creation/basic.py", line 34, in empty
+    return cupy.ndarray(shape, dtype, order=order)
+  File "cupy/_core/core.pyx", line 176, in cupy._core.core.ndarray.__new__
+  File "cupy/_core/core.pyx", line 282, in cupy._core.core._ndarray_base._init
+  File "cupy/cuda/memory.pyx", line 904, in cupy.cuda.memory.alloc
+  File "cupy/cuda/memory.pyx", line 1614, in cupy.cuda.memory.MemoryPool.malloc
+  File "cupy/cuda/memory.pyx", line 1635, in cupy.cuda.memory.MemoryPool.malloc
+  File "cupy/cuda/memory.pyx", line 1350, in cupy.cuda.memory.SingleDeviceMemoryPool.malloc
+  File "cupy/cuda/memory.pyx", line 1376, in cupy.cuda.memory.SingleDeviceMemoryPool._malloc
+  File "cupy/cuda/memory.pyx", line 1560, in cupy.cuda.memory.SingleDeviceMemoryPool._try_malloc
+cupy.cuda.memory.OutOfMemoryError: Out of memory allocating 6,079,875,072 bytes (allocated so far: 7,371,496,448 bytes).

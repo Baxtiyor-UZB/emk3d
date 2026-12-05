@@ -1,0 +1,41 @@
+{
+ "th225": {
+  "theta": 225.0,
+  "bc": {
+   "zm": "wall",
+   "zp": "symmetry",
+   "xm": "outlet",
+   "xp": "inlet",
+   "ym": "outlet",
+   "yp": "inlet"
+  },
+  "iters": 8000,
+  "flow_time_s": 2328.209066390991,
+  "final_res": 5.394243347855175e-05,
+  "scalar_balance": 9.697457337231359e-10,
+  "scalar_info": {
+   "iters": 701,
+   "change": 5.37362466938902e-13,
+   "balance": 9.697459460876872e-10,
+   "stop": "converged"
+  },
+  "roads": {
+   "total_emission_ug_s": 910608.3487475283,
+   "lost_in_buildings_ug_s": 0.0,
+   "source_cells": 2032
+  },
+  "pedestrian": {
+   "z": 2.0,
+   "c_mean": 30.52121721970703,
+   "c_p95": 148.49844277651752,
+   "c_p99": 312.23235072915486,
+   "c_max": 425.62527984865005,
+   "U_mean": 1.3711902541629817
+  },
+  "ground": "rough",
+  "turb": "ske",
+  "c_ground_max": 425.62527984865005,
+  "neg_cells": 0,
+  "umax": 6.29674042679137
+ }
+}

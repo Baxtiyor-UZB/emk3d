@@ -1,0 +1,5 @@
+To'r 180x180x34 = 1101600 katak; binolar 14326 katak (16.2 % maydon)
+it     1  res 1.024e-01 (cont 1.0e-01, mom 1.1e-05)  |u|max 12.849  2s
+it    50  res 2.175e-03 (cont 2.2e-03, mom 1.7e-05)  |u|max 5.082  13s
+it   100  res 1.256e-03 (cont 1.3e-03, mom 1.6e-05)  |u|max 4.480  19s
+Chiziqli manbalar: {'total_emission_ug_s': np.float64(910608.3487475283), 'lost_in_buildings_ug_s': 0.0, 'source_cells': 2032}

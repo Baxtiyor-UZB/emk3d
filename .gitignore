@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# large 3D field files of the runs
+*.npz
+!results/09_Val1b_AIJ_caseA/*/points.npz
+*.npy
+# CODASC measurements (KIT licence: no redistribution) — fetched by data/codasc/download.sh
+data/codasc/*
+!data/codasc/README.md
+!data/codasc/download.sh
+walls.csv
+# local outputs
+*.out
+.ipynb_checkpoints/

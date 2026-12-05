@@ -1,0 +1,6 @@
+gpu_cube_r12	} Tayyor: gpu_cube_r12/ (51 s) 
+gpu_dx4	it    50  res 2.175e-03 (cont 2.2e-03, mom 1.7e-05)  |u|max 5.082  13s it   100  res 1.256e-03 (cont 1.3e-03, mom 1.6e-05)  |u|max 4.480  19s 
+gpu_dx2	it    50  res 1.838e-03 (cont 1.8e-03, mom 6.2e-06)  |u|max 6.714  84s it   100  res 1.013e-03 (cont 1.0e-03, mom 5.2e-06)  |u|max 6.363  152s 
+cpu_cube_r12	} Tayyor: cpu_cube_r12/ (1008 s) 
+cpu_dx4	it    50  res 2.119e-03 (cont 2.1e-03, mom 1.7e-05)  |u|max 5.060  488s it   100  res 1.172e-03 (cont 1.2e-03, mom 1.5e-05)  |u|max 4.465  971s 
+cpu_dx2	it    50  res 1.886e-03 (cont 1.9e-03, mom 6.1e-06)  |u|max 6.711  4732s it   100  res 9.633e-04 (cont 9.6e-04, mom 5.1e-06)  |u|max 6.350  8901s 

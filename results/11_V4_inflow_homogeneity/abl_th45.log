@@ -1,0 +1,4 @@
+u* = 0.3989 m/s, z0 = 0.5 m, sigma_eps(muvofiq) = 1.1674; to'r 60x60x34
+cfg A (rough=False, top=False, sig_eps=1.300): it=348 res=9.7e-08 | 0.9L, z<60 m: max|dU| 146.91 %, |dk| 75.37 %, |deps| 84.73 %; z=2 m: dU +146.91 %, dk -75.37 %
+cfg D (rough=True, top=True, sig_eps=1.167): it=318 res=9.7e-08 | 0.9L, z<60 m: max|dU| 2.82 %, |dk| 3.40 %, |deps| 14.98 %; z=2 m: dU -1.98 %, dk -0.80 %
+Tayyor: abl

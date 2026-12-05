@@ -1,0 +1,24 @@
+To'r 58x44x22 = 56144 katak, bino 216 katak, d = b/6
+it     1  res 3.074e-02 (cont 3.1e-02, mom 1.2e-04)  |u|max 6.201  1s
+it    50  res 1.002e-03 (cont 1.0e-03, mom 9.2e-05)  |u|max 6.193  10s
+it   100  res 2.482e-04 (cont 2.5e-04, mom 5.4e-05)  |u|max 6.193  20s
+it   150  res 3.759e-05 (cont 3.8e-05, mom 4.7e-06)  |u|max 6.193  30s
+it   200  res 9.458e-06 (cont 9.5e-06, mom 1.0e-06)  |u|max 6.193  40s
+it   250  res 2.971e-06 (cont 3.0e-06, mom 2.5e-07)  |u|max 6.193  50s
+Yaqinlashdi: it=290, cont=9.82e-07, 59s
+{
+ "res": 6,
+ "theta": 0.0,
+ "aspect": 1.0,
+ "turb_model": "kl",
+ "cells": 56144,
+ "iters": 290,
+ "time_s": 58.83564257621765,
+ "final_res": 9.82113770980814e-07,
+ "XR_over_b": 2.2169497701205114,
+ "XF_over_b": 0.0,
+ "roof_reattach": false,
+ "umax": 6.192679922893162,
+ "kmax": 1.112492882670221
+}
+Tayyor: kl_cube_r6_th0/ (59 s)

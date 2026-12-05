@@ -1,0 +1,6 @@
+u* = 0.3989 m/s, z0 = 0.5 m, sigma_eps(muvofiq) = 1.1674; to'r 90x3x34
+cfg A (rough=False, top=False, sig_eps=1.300): it=380 res=9.7e-08 | 0.9L, z<60 m: max|dU| 131.90 %, |dk| 74.87 %, |deps| 84.25 %; z=2 m: dU +131.90 %, dk -74.87 %
+cfg B (rough=True, top=False, sig_eps=1.300): it=324 res=9.9e-08 | 0.9L, z<60 m: max|dU| 2.10 %, |dk| 9.60 %, |deps| 24.00 %; z=2 m: dU +1.94 %, dk +6.28 %
+cfg C (rough=True, top=True, sig_eps=1.300): it=290 res=9.9e-08 | 0.9L, z<60 m: max|dU| 1.72 %, |dk| 7.07 %, |deps| 18.45 %; z=2 m: dU -0.29 %, dk +2.71 %
+cfg D (rough=True, top=True, sig_eps=1.167): it=310 res=9.8e-08 | 0.9L, z<60 m: max|dU| 2.75 %, |dk| 3.53 %, |deps| 15.23 %; z=2 m: dU -1.91 %, dk -0.66 %
+Tayyor: abl

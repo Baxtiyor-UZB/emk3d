@@ -1,0 +1,15 @@
+it     1  res 5.718e-04 (cont 5.7e-04, mom 3.7e-04)  |u|max 1.099  0s
+it   100  res 4.643e-05 (cont 4.0e-05, mom 4.6e-05)  |u|max 1.093  5s
+it   200  res 6.670e-06 (cont 6.7e-06, mom 4.9e-07)  |u|max 1.101  9s
+it   300  res 8.801e-07 (cont 8.8e-07, mom 2.6e-08)  |u|max 1.101  14s
+it   400  res 1.187e-07 (cont 1.2e-07, mom 3.2e-09)  |u|max 1.101  18s
+it   500  res 1.594e-08 (cont 1.6e-08, mom 4.1e-10)  |u|max 1.101  23s
+it   600  res 1.541e-09 (cont 1.5e-09, mom 3.1e-11)  |u|max 1.101  27s
+Yaqinlashdi: it=612, cont=9.94e-10, 28s
+nz=8 L=400h eps_mode=fix  y+=105.4  Cf=0.00415  Dean=0.00441  farq=-6.0%  u_b=1.000  28s
+  y+=  106.7  u+= 17.13  log= 16.96
+  y+=  320.2  u+= 19.87  log= 19.64
+  y+=  533.6  u+= 21.37  log= 20.88
+  y+=  747.1  u+= 22.39  log= 21.70
+  y+=  960.5  u+= 23.13  log= 22.32
+  y+= 1174.0  u+= 23.65  log= 22.80

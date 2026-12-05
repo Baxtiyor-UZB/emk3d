@@ -1,0 +1,33 @@
+To'r 340x340x54 = 6242400 katak; binolar 103810 katak (15.0 % maydon)
+Boshlang'ich maydonlar: ~/2-Q1/emc3d_pkg_v0.8/results/final/tashkent_dx2_th45/fields_th45.npz
+it     1  res 2.031e-02 (cont 2.0e-02, mom 2.5e-06)  |u|max 5.105  18s
+it    50  res 2.133e-04 (cont 2.1e-04, mom 4.6e-06)  |u|max 5.079  77s
+it   100  res 1.379e-04 (cont 1.4e-04, mom 3.3e-06)  |u|max 5.077  135s
+it   150  res 9.802e-05 (cont 9.8e-05, mom 2.8e-06)  |u|max 5.076  189s
+Traceback (most recent call last):
+  File "~/emc3d_ishlar/v09/emc3d/tests/demo_city.py", line 84, in <module>
+    s.run(iters=a.iters, tol=a.tol, alpha_u=a.alpha_u, alpha_p=a.alpha_p, ramp=100, log_every=50); tflow = time.time() - t0
+  File "~/emc3d_ishlar/v09/emc3d/core.py", line 770, in run
+    cont = self.iterate(au, ap, alpha_k)
+  File "~/emc3d_ishlar/v09/emc3d/core.py", line 751, in iterate
+    e_new = np.maximum(self.solve_lin(aP, nb, b, self.eps, key="eps"), 1e-10)
+  File "~/emc3d_ishlar/v09/emc3d/core.py", line 560, in solve_lin
+    x, info = self.gpu.solve(aP, nb, b, x0, tol, symmetric, key or ("p" if symmetric else "x"),
+  File "~/emc3d_ishlar/v09/emc3d/gpu.py", line 163, in solve
+    A = self.matrix_gpu(vals)
+  File "~/emc3d_ishlar/v09/emc3d/gpu.py", line 59, in matrix_gpu
+    data = cp.asarray(vals_h)[self.perm]
+  File "cupy/_core/core.pyx", line 1853, in cupy._core.core._ndarray_base.__getitem__
+  File "cupy/_core/_routines_indexing.pyx", line 54, in cupy._core._routines_indexing._ndarray_getitem
+  File "cupy/_core/core.pyx", line 1118, in cupy._core.core._ndarray_base.take
+  File "cupy/_core/_routines_indexing.pyx", line 154, in cupy._core._routines_indexing._ndarray_take
+  File "cupy/_core/_routines_indexing.pyx", line 882, in cupy._core._routines_indexing._take
+  File "cupy/_core/core.pyx", line 176, in cupy._core.core.ndarray.__new__
+  File "cupy/_core/core.pyx", line 282, in cupy._core.core._ndarray_base._init
+  File "cupy/cuda/memory.pyx", line 904, in cupy.cuda.memory.alloc
+  File "cupy/cuda/memory.pyx", line 1614, in cupy.cuda.memory.MemoryPool.malloc
+  File "cupy/cuda/memory.pyx", line 1635, in cupy.cuda.memory.MemoryPool.malloc
+  File "cupy/cuda/memory.pyx", line 1350, in cupy.cuda.memory.SingleDeviceMemoryPool.malloc
+  File "cupy/cuda/memory.pyx", line 1376, in cupy.cuda.memory.SingleDeviceMemoryPool._malloc
+  File "cupy/cuda/memory.pyx", line 1560, in cupy.cuda.memory.SingleDeviceMemoryPool._try_malloc
+cupy.cuda.memory.OutOfMemoryError: Out of memory allocating 347,137,536 bytes (allocated so far: 8,226,016,768 bytes).
