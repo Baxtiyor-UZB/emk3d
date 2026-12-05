@@ -9,7 +9,7 @@
 | b/12 | 241,056 | 2.2113 | 751 | 198 | 2.288 | 766 | 194 |
 | b/16 | 441,408 | 2.1621 | 1263 | 397 | 2.303 | 1284 | 457 |
 
-GCI (Celik et al. 2008; b/8–b/12–b/16, r = 1.5 / 1.33): p = 2.36, extrapolated 2.111, GCI_fine = 2.9 % → **X_R/b = 2.16 ± 0.06** (standard k–ε, +34 % above the measurement).
+Grid convergence: the change between successive grids does not decrease (b/8→b/12: -0.041; b/12→b/16: -0.049), so the sequence is not in the asymptotic range and the three-grid procedure of Celik et al. (2008) is not applicable. Conservative estimate from the two finest grids (p = 2, F_s = 3, r = 4/3; Roache 1994): GCI = 8.8 % → **X_R/b = 2.16 ± 0.19** (standard k–ε, +34 % above the measurement).
 Kato–Launder: X_R/b grows with grid refinement (longer wake) — not monotonic, so no GCI is computed.
 
 ## V-5 scalar conservation (cube b/8, ground source)

@@ -49,7 +49,10 @@ def gci(f1, f2, f3, r21, r32, Fs=1.25):
     return p, fext, Fs * ea / (r21 ** p - 1)
 
 
-p, fext, g = gci(std[16]["XR_over_b"], std[12]["XR_over_b"], std[8]["XR_over_b"], 16 / 12, 12 / 8)
+# The cube sequence is not in the asymptotic range (the change between grids does not decrease), so the
+# three-grid procedure is not applicable; conservative estimate from the two finest grids, p = 2, Fs = 3 (Roache 1994).
+d32, d21 = std[12]["XR_over_b"] - std[8]["XR_over_b"], std[16]["XR_over_b"] - std[12]["XR_over_b"]
+g = 3.0 * abs(d21) / std[16]["XR_over_b"] / ((16 / 12) ** 2 - 1)
 rows = ["| grid | cells | X_R/b standard k–ε | it | GPU time, s | X_R/b Kato–Launder | it | GPU time, s |", "|---|---|---|---|---|---|---|---|"]
 for r in sorted(set(std) | set(kl)):
     a, b = std.get(r, {}), kl.get(r, {})
@@ -58,7 +61,9 @@ for r in sorted(set(std) | set(kl)):
 sc = J("04_V5_scalar", "run_scalar_res8_th0", "summary.json")
 txt = ["# T03 — Surface-mounted cube: V-6 grid convergence, Val-1a, V-5 scalar, V-7 invariance\n",
        "θ = 0, tol 1e-6, Martinuzzi & Tropea (1993): X_R/b = 1.61.\n", *rows,
-       f"\nGCI (Celik et al. 2008; b/8–b/12–b/16, r = 1.5 / 1.33): p = {p:.2f}, extrapolated {fext:.3f}, GCI_fine = {100 * g:.1f} % "
+       f"\nGrid convergence: the change between successive grids does not decrease (b/8→b/12: {d32:+.3f}; b/12→b/16: {d21:+.3f}), "
+       f"so the sequence is not in the asymptotic range and the three-grid procedure of Celik et al. (2008) is not applicable. "
+       f"Conservative estimate from the two finest grids (p = 2, F_s = 3, r = 4/3; Roache 1994): GCI = {100 * g:.1f} % "
        f"→ **X_R/b = {std[16]['XR_over_b']:.2f} ± {g * std[16]['XR_over_b']:.2f}** (standard k–ε, +{100 * (std[16]['XR_over_b'] / 1.61 - 1):.0f} % above the measurement).",
        "Kato–Launder: X_R/b grows with grid refinement (longer wake) — not monotonic, so no GCI is computed.\n",
        "## V-5 scalar conservation (cube b/8, ground source)\n",

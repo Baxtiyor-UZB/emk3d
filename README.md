@@ -82,20 +82,20 @@ Each script prints its arguments and convergence history and writes `summary.jso
 
 | paper | study | table file | results | script(s) |
 |---|---|---|---|---|
-| Table I | boundary conditions (no computation) | — | — | `emc3d/core.py` (`wind_bcs`) |
-| Table II, Fig. 1 | V-1 manufactured solution | T01 | `results/01_V1_mms` | `mms3d.py`, `make_figures.py` |
-| Table III | V-2 lid-driven cubic cavity, grid study, Richardson extrapolation | T02 | `results/02_V2_cavity` | `cavity3d.py` |
-| Sec. III C | V-3 turbulent channel with wall functions | T02 | `results/03_V3_channel` | `channel3d.py` |
-| Sec. III D | V-5 scalar conservation | T03 | `results/04_V5_scalar` | `scalar3d.py` |
-| Fig. 2, Sec. III E | V-6 cube, grid convergence index; V-7 rotation/mirror invariance | T03 | `results/05_V6_cube_GCI`, `results/06_V7_rotation` | `cube3d.py` |
-| Table IV | path independence of the converged solution | T04 | `results/07_path_independence`, `docs/development_log.md` | `cube3d.py`, `demo_city.py` |
-| Sec. IV A | Val-1a cube with Kato–Launder | T03 | `results/08_Val1a_cube_KL` | `cube3d.py --turb kl` |
-| Table V, Fig. 3 | Val-1b AIJ Case A (1:1:2 building) | T05 | `results/09_Val1b_AIJ_caseA` | `aij_caseA.py`, `aij_plot.py` |
-| Table VI, Figs. 4–5 | Val-3 CODASC street canyon | T06 | `results/10_Val3_CODASC` | `codasc3d_full.py`, `codasc_summary.py` |
-| Table VII, Fig. 6 | V-4 horizontal homogeneity of the approach flow | T07 | `results/11_V4_inflow_homogeneity` | `abl_homog.py`, `make_figures.py` |
-| Table VIII, Fig. 7 | Tashkent district, 8 wind directions, 2 m grid check | T08 | `results/12_tashkent` | `demo_city.py`, `tash_summary.py`, `pedestrian_z2.py`, `gci_city.py` |
-| Table IX, Fig. 8 | peak-hour traffic NOx scenarios | T10 | `results/14_traffic_scenarios` | `demo_city.py --combo`, `tash_scenarios.py`, `tools/emissions/` |
-| Table X | CPU vs GPU performance (same code) | T09 | `results/13_performance` | `results/13_performance/run_bench*.sh` |
+| Table 1 | boundary conditions (no computation) | — | — | `emc3d/core.py` (`wind_bcs`) |
+| Table 2, Fig. 1 | V-1 manufactured solution | T01 | `results/01_V1_mms` | `mms3d.py`, `make_figures.py` |
+| Table 3 | V-2 lid-driven cubic cavity, grid study, Richardson extrapolation | T02 | `results/02_V2_cavity` | `cavity3d.py` |
+| Section 3.3 | V-3 turbulent channel with wall functions | T02 | `results/03_V3_channel` | `channel3d.py` |
+| Section 3.4 | V-5 scalar conservation | T03 | `results/04_V5_scalar` | `scalar3d.py` |
+| Fig. 2, Section 3.5 | V-6 cube, grid convergence index; V-7 rotation/mirror invariance | T03 | `results/05_V6_cube_GCI`, `results/06_V7_rotation` | `cube3d.py` |
+| Table 4 | path independence of the converged solution | T04 | `results/07_path_independence`, `docs/development_log.md` | `cube3d.py`, `demo_city.py` |
+| Section 4.1 | Val-1a cube with Kato–Launder | T03 | `results/08_Val1a_cube_KL` | `cube3d.py --turb kl` |
+| Table 5, Fig. 3 | Val-1b AIJ Case A (1:1:2 building) | T05 | `results/09_Val1b_AIJ_caseA` | `aij_caseA.py`, `aij_plot.py` |
+| Table 6, Figs. 4–5 | Val-3 CODASC street canyon | T06 | `results/10_Val3_CODASC` | `codasc3d_full.py`, `codasc_summary.py` |
+| Table 7, Fig. 6 | V-4 horizontal homogeneity of the approach flow | T07 | `results/11_V4_inflow_homogeneity` | `abl_homog.py`, `make_figures.py` |
+| Table 8, Fig. 7 | Tashkent district, 8 wind directions, 2 m grid check | T08 | `results/12_tashkent` | `demo_city.py`, `tash_summary.py`, `pedestrian_z2.py`, `gci_city.py` |
+| Table 9, Fig. 8 | peak-hour traffic NOx scenarios | T10 | `results/14_traffic_scenarios` | `demo_city.py --combo`, `tash_scenarios.py`, `tools/emissions/` |
+| Table 10 | CPU vs GPU performance (same code) | T09 | `results/13_performance` | `results/13_performance/run_bench*.sh` |
 
 Scripts are in `emc3d/tests/` unless a path is given. Section and table numbers refer to the submitted manuscript.
 The emission inventory of the traffic scenarios is documented in `results/14_traffic_scenarios/EMISSIONS.md`, and the
@@ -111,7 +111,7 @@ python emc3d/tests/make_figures.py .    # paper/figures/F01, F05
 python emc3d/tests/aij_plot.py results/09_Val1b_AIJ_caseA/std_r16   # Fig. 3 from the stored point data
 ```
 
-`pedestrian_z2.py` (Table VIII, pedestrian-level statistics at exactly z = 2 m) and `tash_scenarios.py` (Table IX, Fig. 8) read
+`pedestrian_z2.py` (Table 8, pedestrian-level statistics at exactly z = 2 m) and `tash_scenarios.py` (Table 9, Fig. 8) read
 the 3D field files of the Tashkent runs, which are not included (see below); their outputs are stored in `results/12_tashkent/`
 and `results/14_traffic_scenarios/`.
 
@@ -172,4 +172,4 @@ own licences (table above).
 
 Funded by the Ministry of Digital Technologies of the Republic of Uzbekistan, applied research project No. EMK.4/2026:4.
 We thank the Karlsruhe Institute of Technology for the CODASC database and the Architectural Institute of Japan for the open
-benchmark data. Contact: corresponding author, Digital Technologies and Artificial Intelligence Research Institute, Tashkent.
+benchmark data. Contact: corresponding author, Digital Technologies and Artificial Intelligence Development Research Institute, Tashkent.
