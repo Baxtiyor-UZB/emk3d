@@ -137,7 +137,7 @@ a0 = J("11_V4_inflow_homogeneity", "summary_th0.json")["args"]
 write("T07_V4_inflow_homogeneity.md", "# T07 — V-4 horizontal homogeneity of the inflow (empty domain)\n\n"
       f"L = {a0['L']:g} m, z₀ = {a0['z0']} m, U(z_ref = {a0['zref']:g} m) = {a0['uH']} m/s, tol {a0['tol']:g}; differences at 0.9L relative to the inlet.\n\n"
       + "\n".join(rows) + "\n\nConfiguration D is used in the paper. Profile files: `results/11_V4_inflow_homogeneity/profile_*.csv`; "
-      "figure: `paper/figures/F05_V4_profiles.png`.")
+      "figure: `paper/figures/Figure6.pdf`.")
 
 # ------------------------------------------------------------ T08 Tashkent
 pz = open(os.path.join(N, "12_tashkent", "pedestrian_z2.md"), encoding="utf-8").read()

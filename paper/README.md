@@ -18,18 +18,25 @@ runs); the paper shows a subset.
 | Table 9 (traffic scenarios) | `tables/T10_traffic_scenarios.md` |
 | Table 10 (CPU vs GPU) | `tables/T09_performance.md` |
 
-| paper | file | produced by |
+| paper | file | needs, besides the repository |
 |---|---|---|
-| Fig. 1 | `figures/F01_V1_mms_order.png` | `make_figures.py` |
-| Fig. 2 | `figures/F02_V6_cube_b16_std.png` | `cube3d.py --res 16` (`results/05_V6_cube_GCI/run_cube_res16_th0_ar1/fig_cube.png`) |
-| Fig. 3 | `figures/F03a_Val1b_AIJ_std_b16.png` | `aij_plot.py results/09_Val1b_AIJ_caseA/std_r16` |
-| Fig. 4 | `figures/F04a_Val3_CODASC_a90.png` | `codasc_summary.py` |
-| Fig. 5 | `figures/F04b_Val3_CODASC_a45.png` | `codasc_summary.py` |
-| Fig. 6 | `figures/F05_V4_profiles.png` | `make_figures.py` |
-| Fig. 7 | `figures/F06_tashkent_8_directions.png` | `tash_summary.py` |
-| Fig. 8 | `figures/F09_tashkent_scenario_central.png` | `tash_scenarios.py` |
-| supplementary | `figures/F03b_Val1b_AIJ_KL_b16.png` (AIJ, Kato–Launder), `figures/F04c_Val3_CODASC_a0.png` (CODASC, parallel wind), `figures/F07_tashkent_direction_diagram.png` (pedestrian-level c̄ and c₉₅ versus wind direction) | as above |
+| Fig. 1 | `figures/Figure1.pdf` | — |
+| Fig. 2 | `figures/Figure2.png` | velocity field of the cube run at b/16 |
+| Fig. 3 | `figures/Figure3.pdf` | — |
+| Fig. 4 | `figures/Figure4.pdf` | wall concentrations of the CODASC runs (`walls.npz`, with the measurements) |
+| Fig. 5 | `figures/Figure5.pdf` | as Fig. 4 |
+| Fig. 6 | `figures/Figure6.pdf` | — |
+| Fig. 7 | `figures/Figure7.png` | concentration fields of the eight Tashkent runs |
+| Fig. 8 | `figures/Figure8.png` | concentration fields of the eight traffic-scenario runs |
 
-Figures 2, 7 and 8 are the submitted versions, whose surrounding white space was trimmed after generation; the scripts
-reproduce the same content. Figures 4, 5 and `F04c` plot CODASC measurements (© CODASC, KIT).
+All eight are drawn by `emc3d/tests/make_paper_figures.py` in the form submitted to the journal (line plots as vector
+PDF, field maps as 600 dpi PNG). The 3D field files are not included in the repository and CODASC measurements may not
+be redistributed, so the script skips a figure whose input is missing; re-running the corresponding computation
+recreates the input.
+
+Supplementary figures, not in the paper: `figures/F03b_Val1b_AIJ_KL_b16.png` (AIJ, Kato–Launder; `aij_plot.py`),
+`figures/F04c_Val3_CODASC_a0.png` (CODASC, parallel wind; `codasc_summary.py`), `figures/F07_tashkent_direction_diagram.png`
+(pedestrian-level c̄ and c₉₅ versus wind direction; `tash_summary.py`).
+
+Figures 4, 5 and `F04c` plot CODASC measurements (© CODASC, KIT).
 Section numbers refer to the submitted manuscript.
