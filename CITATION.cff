@@ -30,7 +30,7 @@ authors: &authors
     affiliation: "Tashkent State Agrarian University, Tashkent, Uzbekistan"
 preferred-citation:
   type: article
-  title: "A path-independent, GPU-accelerated finite-volume RANS solver with direction-adaptive open boundaries for urban pollutant dispersion: Mathematical model, numerical method, verification and validation"
+  title: "Path-independent convergence and direction-adaptive open boundaries in a finite-volume RANS solver for urban pollutant dispersion"
   authors: *authors
   journal: "Mathematics"
   year: 2026
