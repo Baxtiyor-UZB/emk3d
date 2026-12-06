@@ -83,7 +83,7 @@ Each script prints its arguments and convergence history and writes `summary.jso
 | paper | study | table file | results | script(s) |
 |---|---|---|---|---|
 | Table 1 | boundary conditions (no computation) | — | — | `emc3d/core.py` (`wind_bcs`) |
-| Table 2, Fig. 1 | V-1 manufactured solution | T01 | `results/01_V1_mms` | `mms3d.py`, `make_figures.py` |
+| Table 2, Fig. 1 | V-1 manufactured solution | T01 | `results/01_V1_mms` | `mms3d.py`, `make_paper_figures.py` |
 | Table 3 | V-2 lid-driven cubic cavity, grid study, Richardson extrapolation | T02 | `results/02_V2_cavity` | `cavity3d.py` |
 | Section 3.3 | V-3 turbulent channel with wall functions | T02 | `results/03_V3_channel` | `channel3d.py` |
 | Section 3.4 | V-5 scalar conservation | T03 | `results/04_V5_scalar` | `scalar3d.py` |
@@ -92,7 +92,7 @@ Each script prints its arguments and convergence history and writes `summary.jso
 | Section 4.1 | Val-1a cube with Kato–Launder | T03 | `results/08_Val1a_cube_KL` | `cube3d.py --turb kl` |
 | Table 5, Fig. 3 | Val-1b AIJ Case A (1:1:2 building) | T05 | `results/09_Val1b_AIJ_caseA` | `aij_caseA.py`, `aij_plot.py` |
 | Table 6, Figs. 4–5 | Val-3 CODASC street canyon | T06 | `results/10_Val3_CODASC` | `codasc3d_full.py`, `codasc_summary.py` |
-| Table 7, Fig. 6 | V-4 horizontal homogeneity of the approach flow | T07 | `results/11_V4_inflow_homogeneity` | `abl_homog.py`, `make_figures.py` |
+| Table 7, Fig. 6 | V-4 horizontal homogeneity of the approach flow | T07 | `results/11_V4_inflow_homogeneity` | `abl_homog.py`, `make_paper_figures.py` |
 | Table 8, Fig. 7 | Tashkent district, 8 wind directions, 2 m grid check | T08 | `results/12_tashkent` | `demo_city.py`, `tash_summary.py`, `pedestrian_z2.py`, `gci_city.py` |
 | Table 9, Fig. 8 | peak-hour traffic NOx scenarios | T10 | `results/14_traffic_scenarios` | `demo_city.py --combo`, `tash_scenarios.py`, `tools/emissions/` |
 | Table 10 | CPU vs GPU performance (same code) | T09 | `results/13_performance` | `results/13_performance/run_bench*.sh` |
@@ -107,8 +107,7 @@ From the stored results, without any computation (seconds):
 
 ```bash
 python emc3d/tests/make_tables.py .     # paper/tables/T01–T10
-python emc3d/tests/make_figures.py .    # paper/figures/F01, F05
-python emc3d/tests/aij_plot.py results/09_Val1b_AIJ_caseA/std_r16   # Fig. 3 from the stored point data
+python emc3d/tests/make_paper_figures.py .    # paper/figures/Figure1, Figure3, Figure6 (the others need field files)
 ```
 
 `pedestrian_z2.py` (Table 8, pedestrian-level statistics at exactly z = 2 m) and `tash_scenarios.py` (Table 9, Fig. 8) read
@@ -147,7 +146,7 @@ Set `EMC3D_BACKEND=gpu` to use the GPU. Typical GPU times: cube b/12 51 s; Tashk
 | CODASC street-canyon data | **not included** | CODASC data base, Laboratory of Building- and Environmental Aerodynamics, IfH, Karlsruhe Institute of Technology (KIT), [www.codasc.de](http://www.codasc.de); free for scientific, non-commercial use with citation, redistribution not permitted. `data/codasc/download.sh` fetches it from KIT. |
 | vehicle emission factors | downloaded by `emc3d/tools/emissions/` | EMEP/EEA air pollutant emission inventory guidebook 2023 (2026 update), road transport, Appendix 4 (COPERT 5 factors) |
 
-Figures in `results/10_Val3_CODASC/` and `paper/figures/F04*` plot CODASC measurements: © CODASC, KIT.
+Figures in `results/10_Val3_CODASC/` and `paper/figures/Figure4.pdf`, `Figure5.pdf`, `F04c*` plot CODASC measurements: © CODASC, KIT.
 
 ## What is not in this repository
 
