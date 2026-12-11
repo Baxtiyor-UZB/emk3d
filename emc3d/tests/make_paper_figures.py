@@ -10,8 +10,8 @@ Figures 1, 3 and 6 need only the repository. <fields root> holds the large files
   v10_trafik/ts_dx4_th*/fields_th*.npz                                   Figure 8
 
 Output (default paper/figures): Figure1.pdf ... Figure8.png. Line plots are vector PDF, field maps are 600 dpi PNG.
-The full-width figures (3, 4, 5, 7, 8) are saved at their printed width (7.27 in in the MDPI layout), so 9 pt in the
-script is 9 pt on the page. No titles inside the figures; panels are labelled (a), (b), ...
+The full-width figures (3, 4, 5, 7, 8) are saved at their printed width (7.27 in in the MDPI layout), so the font size FS in the
+script is the size on the page (10.5 pt since revision 1; 9 pt before). No titles inside the figures; panels are labelled (a), (b), ...
 """
 import sys, os, re, glob, json
 import numpy as np
@@ -25,10 +25,11 @@ OUT = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, "paper", "figures
 os.makedirs(OUT, exist_ok=True)
 R = lambda *p: os.path.join(ROOT, "results", *p)
 
+FS = 10.5                  # base font size (pt) on the printed page; labels and legends were enlarged at revision 1
 S = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#8e5bd0"]; INK = "#0b0b0b"; INK2 = "#52514e"; GRID = "#e4e3df"
 plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9, "legend.fontsize": 8,
-    "xtick.labelsize": 8, "ytick.labelsize": 8, "mathtext.default": "it", "mathtext.fontset": "dejavusans",
+    "font.family": "DejaVu Sans", "font.size": FS, "axes.labelsize": FS, "axes.titlesize": FS, "legend.fontsize": FS - 1,
+    "xtick.labelsize": FS - 1, "ytick.labelsize": FS - 1, "mathtext.default": "it", "mathtext.fontset": "dejavusans",
     "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2, "ytick.color": INK2, "axes.linewidth": 0.7,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.5, "lines.linewidth": 1.5, "lines.markersize": 4.5,
     "legend.frameon": False, "savefig.dpi": 600, "savefig.bbox": "tight", "savefig.pad_inches": 0.02, "pdf.fonttype": 42})
@@ -40,9 +41,9 @@ UGM3 = r"$\mu$g m$^{-3}$"
 def panel(ax, s, inside=True, **kw):
     """Panel label (a), (b), ..."""
     if inside:
-        ax.text(0.03, 0.96, s, transform=ax.transAxes, va="top", ha="left", fontsize=9, color=INK, **kw)
+        ax.text(0.03, 0.96, s, transform=ax.transAxes, va="top", ha="left", fontsize=FS, color=INK, **kw)
     else:
-        ax.set_title(s, loc="left", fontsize=9, color=INK, pad=3)
+        ax.set_title(s, loc="left", fontsize=FS, color=INK, pad=3)
 
 
 def save(fig, name, width=None):
@@ -67,7 +68,7 @@ for j, comp in enumerate("uwp"):
         r = sorted(tab[sch]); h = np.array([1.0 / n for n, *_ in r]); e = np.array([x[1 + j] for x in r])
         ax.loglog(h, e, ls, color=S[j], marker="osd"[j], mfc=mfc or S[j], mec=S[j], label=f"${comp}$, {sch.upper()}")
 h0 = np.array([1 / 64, 1 / 8]); ax.loglog(h0, 0.6 * 1.03e-4 * (h0 / h0[0]) ** 2, ":", color=INK2, lw=1.0)
-ax.text(1 / 14, 0.6 * 1.03e-4 * (64 / 14) ** 2 * 0.42, "slope 2", color=INK2, fontsize=8, rotation=40)
+ax.text(1 / 14, 0.6 * 1.03e-4 * (64 / 14) ** 2 * 0.42, "slope 2", color=INK2, fontsize=FS - 1, rotation=40)
 ax.set_xlabel("$h = 1/n$"); ax.set_ylabel("$L_2$ error")
 ax.set_xticks([1 / 64, 1 / 32, 1 / 16, 1 / 8]); ax.set_xticklabels(["1/64", "1/32", "1/16", "1/8"])
 ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
@@ -97,7 +98,8 @@ if os.path.exists(f):
     stream(ax[0], xc, zc, u[:, j0], w[:, j0], (-3, 8), (0, 3)); stream(ax[1], xc, yc, u[:, :, kz], v[:, :, kz], (-3, 8), (-3, 3))
     for a_, lim, lab, s in ((ax[0], (0, 3), "$z/b$", "(a)"), (ax[1], (-3, 3), "$y/b$", "(b)")):
         a_.set_xlim(-3, 8); a_.set_ylim(*lim); a_.set_aspect("equal"); a_.set_ylabel(lab); a_.grid(False)
-        a_.text(0.015, 0.95 if s == "(a)" else 0.975, s, transform=a_.transAxes, va="top", color="w", fontsize=9)
+        a_.text(0.015, 0.95 if s == "(a)" else 0.975, s, transform=a_.transAxes, va="top", color=INK, fontsize=FS, zorder=10,
+                bbox=dict(facecolor="white", edgecolor="none", pad=1.5, alpha=0.9))
     ax[1].set_xlabel("$x/b$")
     fig.colorbar(im, ax=ax, label=r"$|\mathbf{u}|/u_H$", shrink=0.9, pad=0.02, aspect=30)
     save(fig, "Figure2.png")
