@@ -1,0 +1,144 @@
+To'r 180x180x34 = 1101600 katak; binolar 14326 katak (16.2 % maydon)
+Boshlang'ich maydonlar: ~/emc3d_ishlar/v10_trafik/tb_dx4_th135/fields_th135.npz
+it     1  res 2.574e-02 (cont 2.6e-02, mom 3.4e-06)  |u|max 4.884  2s
+it    50  res 3.548e-05 (cont 3.5e-05, mom 8.7e-08)  |u|max 4.891  9s
+it   100  res 1.175e-05 (cont 1.2e-05, mom 6.1e-08)  |u|max 4.891  15s
+it   150  res 5.790e-06 (cont 5.8e-06, mom 4.4e-08)  |u|max 4.890  22s
+it   200  res 3.465e-06 (cont 3.5e-06, mom 3.3e-08)  |u|max 4.890  27s
+it   250  res 2.017e-06 (cont 2.0e-06, mom 2.5e-08)  |u|max 4.890  33s
+it   300  res 1.233e-06 (cont 1.2e-06, mom 1.9e-08)  |u|max 4.890  39s
+Yaqinlashdi: it=325, cont=9.97e-07, 42s
+Chiziqli manbalar: {'total_emission_ug_s': np.float64(1222180.7967462298), 'lost_in_buildings_ug_s': 0.0, 'source_cells': 2321}
+ssenariy markaziy: {"weights": {"R0": 0.78, "R1": 0.78, "Q0_150": 0.24, "Q150_200": 0.24}, "total_ug_s": 1137780.6396391029, "balance": 9.83302690230218e-10, "scalar_info": {"iters": 568, "change": 2.7764004060034022e-12, "balance": 9.83302690230218e-10, "stop": "converged"}, "neg_cells": 0}
+ssenariy markaziy_L150: {"weights": {"R0": 0.78, "R1": 0.78, "Q0_150": 0.24}, "total_ug_s": 1097238.132687477, "balance": -9.748399066139233e-10, "scalar_info": {"iters": 584, "change": 1.4260208954787765e-11, "balance": -9.7484025910064e-10, "stop": "converged"}, "neg_cells": 0}
+ssenariy markaziy_L250: {"weights": {"R0": 0.78, "R1": 0.78, "Q0_150": 0.24, "Q150_200": 0.24, "Q200_250": 0.24}, "total_ug_s": 1163929.278896898, "balance": 9.845481940955855e-10, "scalar_info": {"iters": 584, "change": 9.175471458641178e-13, "balance": 9.845481940955855e-10, "stop": "converged"}, "neg_cells": 0}
+ssenariy past: {"weights": {"R0": 0.27, "R1": 0.27, "Q0_150": 0.14}, "total_ug_s": 413952.13000289694, "balance": -9.77968175751082e-10, "scalar_info": {"iters": 672, "change": 7.990199983468426e-13, "balance": -9.779677085933616e-10, "stop": "converged"}, "neg_cells": 0}
+ssenariy yuqori: {"weights": {"R0": 1.6, "R1": 1.6, "Q0_150": 0.32, "Q150_200": 0.32, "Q200_250": 0.32}, "total_ug_s": 2236326.9513739916, "balance": 9.803810046436807e-10, "scalar_info": {"iters": 651, "change": 9.252313994226783e-13, "balance": 9.803810046436805e-10, "stop": "converged"}, "neg_cells": 0}
+{
+ "theta": 135.0,
+ "bc": {
+  "zm": "wall",
+  "zp": "symmetry",
+  "xm": "outlet",
+  "xp": "inlet",
+  "ym": "inlet",
+  "yp": "outlet"
+ },
+ "iters": 325,
+ "flow_time_s": 41.866647481918335,
+ "final_res": 9.972399082496186e-07,
+ "scalar_balance": 9.840233117551837e-10,
+ "scalar_info": {
+  "iters": 651,
+  "change": 9.252313994226783e-13,
+  "balance": 9.803810046436805e-10,
+  "stop": "converged"
+ },
+ "roads": {
+  "total_emission_ug_s": 1222180.7967462298,
+  "lost_in_buildings_ug_s": 0.0,
+  "source_cells": 2321
+ },
+ "pedestrian": {
+  "z": 2.0,
+  "c_mean": 41.08836771107828,
+  "c_p95": 207.207045083482,
+  "c_p99": 300.2332064418317,
+  "c_max": 371.6783563171079,
+  "U_mean": 1.2795692860282513
+ },
+ "ground": "rough",
+ "turb": "ske",
+ "basis": {
+  "markaziy": {
+   "weights": {
+    "R0": 0.78,
+    "R1": 0.78,
+    "Q0_150": 0.24,
+    "Q150_200": 0.24
+   },
+   "total_ug_s": 1137780.6396391029,
+   "balance": 9.83302690230218e-10,
+   "scalar_info": {
+    "iters": 568,
+    "change": 2.7764004060034022e-12,
+    "balance": 9.83302690230218e-10,
+    "stop": "converged"
+   },
+   "neg_cells": 0
+  },
+  "markaziy_L150": {
+   "weights": {
+    "R0": 0.78,
+    "R1": 0.78,
+    "Q0_150": 0.24
+   },
+   "total_ug_s": 1097238.132687477,
+   "balance": -9.748399066139233e-10,
+   "scalar_info": {
+    "iters": 584,
+    "change": 1.4260208954787765e-11,
+    "balance": -9.7484025910064e-10,
+    "stop": "converged"
+   },
+   "neg_cells": 0
+  },
+  "markaziy_L250": {
+   "weights": {
+    "R0": 0.78,
+    "R1": 0.78,
+    "Q0_150": 0.24,
+    "Q150_200": 0.24,
+    "Q200_250": 0.24
+   },
+   "total_ug_s": 1163929.278896898,
+   "balance": 9.845481940955855e-10,
+   "scalar_info": {
+    "iters": 584,
+    "change": 9.175471458641178e-13,
+    "balance": 9.845481940955855e-10,
+    "stop": "converged"
+   },
+   "neg_cells": 0
+  },
+  "past": {
+   "weights": {
+    "R0": 0.27,
+    "R1": 0.27,
+    "Q0_150": 0.14
+   },
+   "total_ug_s": 413952.13000289694,
+   "balance": -9.77968175751082e-10,
+   "scalar_info": {
+    "iters": 672,
+    "change": 7.990199983468426e-13,
+    "balance": -9.779677085933616e-10,
+    "stop": "converged"
+   },
+   "neg_cells": 0
+  },
+  "yuqori": {
+   "weights": {
+    "R0": 1.6,
+    "R1": 1.6,
+    "Q0_150": 0.32,
+    "Q150_200": 0.32,
+    "Q200_250": 0.32
+   },
+   "total_ug_s": 2236326.9513739916,
+   "balance": 9.803810046436807e-10,
+   "scalar_info": {
+    "iters": 651,
+    "change": 9.252313994226783e-13,
+    "balance": 9.803810046436805e-10,
+    "stop": "converged"
+   },
+   "neg_cells": 0
+  }
+ },
+ "basis_q": 1000.0,
+ "c_ground_max": 371.6783563171079,
+ "neg_cells": 0,
+ "umax": 6.302360509177203
+}
+Tayyor: ts_dx4_th135

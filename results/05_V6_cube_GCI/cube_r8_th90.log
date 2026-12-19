@@ -1,0 +1,28 @@
+To'r 71x72x27 = 138024 katak, bino 512 katak, d = b/8
+it     1  res 1.722e-02 (cont 1.7e-02, mom 1.0e-04)  |u|max 16.328  1s
+it    50  res 8.490e-04 (cont 8.5e-04, mom 9.4e-05)  |u|max 2.967  14s
+it   100  res 6.714e-04 (cont 6.7e-04, mom 8.6e-05)  |u|max 2.813  29s
+it   150  res 1.141e-04 (cont 1.1e-04, mom 3.3e-05)  |u|max 2.872  43s
+it   200  res 6.174e-05 (cont 6.2e-05, mom 1.3e-05)  |u|max 2.900  57s
+it   250  res 3.562e-05 (cont 3.6e-05, mom 6.4e-06)  |u|max 2.913  71s
+it   300  res 2.206e-05 (cont 2.2e-05, mom 2.5e-06)  |u|max 2.918  85s
+it   350  res 7.692e-06 (cont 7.7e-06, mom 9.9e-07)  |u|max 2.919  99s
+it   400  res 3.216e-06 (cont 3.2e-06, mom 4.8e-07)  |u|max 2.919  114s
+it   450  res 2.054e-06 (cont 2.1e-06, mom 2.3e-07)  |u|max 2.919  128s
+it   500  res 1.175e-06 (cont 1.2e-06, mom 9.4e-08)  |u|max 2.919  143s
+Yaqinlashdi: it=516, cont=9.61e-07, 148s
+{
+ "res": 8,
+ "theta": 90.0,
+ "aspect": 1.0,
+ "cells": 138024,
+ "iters": 516,
+ "time_s": 147.63506412506104,
+ "final_res": 9.605541117622242e-07,
+ "XR_over_b": 0.22229015775654032,
+ "XF_over_b": 4.8545198147437345,
+ "roof_reattach": true,
+ "umax": 2.9192745891071743,
+ "kmax": 2.371194568784834
+}
+Tayyor: run_cube_res8_th90_ar1/ (148 s)

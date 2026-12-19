@@ -1,0 +1,66 @@
+Grid 153x120x60 = 1101600 cells, building 13824 cells, d = b/24
+it     1  res 2.180e-02 (cont 2.2e-02, mom 1.5e-05)  |u|max 13.371  2s
+it    50  res 1.122e-03 (cont 1.1e-03, mom 2.0e-05)  |u|max 6.256  21s
+it   100  res 6.503e-04 (cont 6.5e-04, mom 2.0e-05)  |u|max 6.256  39s
+it   150  res 6.113e-04 (cont 6.1e-04, mom 1.6e-05)  |u|max 6.256  54s
+it   200  res 5.359e-04 (cont 5.4e-04, mom 1.4e-05)  |u|max 6.256  68s
+it   250  res 5.490e-04 (cont 5.5e-04, mom 1.2e-05)  |u|max 6.256  80s
+it   300  res 3.448e-04 (cont 3.4e-04, mom 1.1e-05)  |u|max 6.256  93s
+it   350  res 3.232e-04 (cont 3.2e-04, mom 9.6e-06)  |u|max 6.256  106s
+it   400  res 3.214e-04 (cont 3.2e-04, mom 8.2e-06)  |u|max 6.256  117s
+it   450  res 2.240e-04 (cont 2.2e-04, mom 7.1e-06)  |u|max 6.256  129s
+it   500  res 1.945e-04 (cont 1.9e-04, mom 6.2e-06)  |u|max 6.256  141s
+it   550  res 1.661e-04 (cont 1.7e-04, mom 5.3e-06)  |u|max 6.256  156s
+it   600  res 1.401e-04 (cont 1.4e-04, mom 4.6e-06)  |u|max 6.256  170s
+it   650  res 1.576e-04 (cont 1.6e-04, mom 4.0e-06)  |u|max 6.256  185s
+it   700  res 1.232e-04 (cont 1.2e-04, mom 3.4e-06)  |u|max 6.256  200s
+it   750  res 1.035e-04 (cont 1.0e-04, mom 2.8e-06)  |u|max 6.256  215s
+it   800  res 1.039e-04 (cont 1.0e-04, mom 2.3e-06)  |u|max 6.256  230s
+it   850  res 6.508e-05 (cont 6.5e-05, mom 1.9e-06)  |u|max 6.256  244s
+it   900  res 7.109e-05 (cont 7.1e-05, mom 1.6e-06)  |u|max 6.256  257s
+it   950  res 5.506e-05 (cont 5.5e-05, mom 1.3e-06)  |u|max 6.256  270s
+it  1000  res 2.738e-05 (cont 2.7e-05, mom 1.1e-06)  |u|max 6.256  284s
+it  1050  res 4.289e-05 (cont 4.3e-05, mom 9.0e-07)  |u|max 6.256  297s
+it  1100  res 2.873e-05 (cont 2.9e-05, mom 7.3e-07)  |u|max 6.256  311s
+it  1150  res 3.213e-05 (cont 3.2e-05, mom 6.0e-07)  |u|max 6.256  324s
+it  1200  res 2.619e-05 (cont 2.6e-05, mom 4.9e-07)  |u|max 6.256  338s
+it  1250  res 1.743e-05 (cont 1.7e-05, mom 4.1e-07)  |u|max 6.256  346s
+it  1300  res 1.463e-05 (cont 1.5e-05, mom 3.4e-07)  |u|max 6.256  354s
+it  1350  res 1.264e-05 (cont 1.3e-05, mom 2.9e-07)  |u|max 6.256  362s
+it  1400  res 7.090e-06 (cont 7.1e-06, mom 2.5e-07)  |u|max 6.256  370s
+it  1450  res 9.466e-06 (cont 9.5e-06, mom 2.2e-07)  |u|max 6.256  378s
+it  1500  res 8.542e-06 (cont 8.5e-06, mom 2.0e-07)  |u|max 6.256  386s
+it  1550  res 5.203e-06 (cont 5.2e-06, mom 1.8e-07)  |u|max 6.256  395s
+it  1600  res 5.343e-06 (cont 5.3e-06, mom 1.7e-07)  |u|max 6.256  403s
+it  1650  res 5.287e-06 (cont 5.3e-06, mom 1.6e-07)  |u|max 6.256  411s
+it  1700  res 3.885e-06 (cont 3.9e-06, mom 1.4e-07)  |u|max 6.256  420s
+it  1750  res 2.897e-06 (cont 2.9e-06, mom 1.3e-07)  |u|max 6.256  428s
+it  1800  res 4.395e-06 (cont 4.4e-06, mom 1.2e-07)  |u|max 6.256  436s
+it  1850  res 3.599e-06 (cont 3.6e-06, mom 1.1e-07)  |u|max 6.256  444s
+it  1900  res 3.823e-06 (cont 3.8e-06, mom 1.0e-07)  |u|max 6.256  452s
+it  1950  res 3.091e-06 (cont 3.1e-06, mom 9.5e-08)  |u|max 6.256  460s
+it  2000  res 3.621e-06 (cont 3.6e-06, mom 8.6e-08)  |u|max 6.256  468s
+it  2050  res 1.959e-06 (cont 2.0e-06, mom 7.6e-08)  |u|max 6.256  476s
+it  2100  res 1.848e-06 (cont 1.8e-06, mom 6.8e-08)  |u|max 6.256  486s
+it  2150  res 2.146e-06 (cont 2.1e-06, mom 6.1e-08)  |u|max 6.256  494s
+it  2200  res 2.454e-06 (cont 2.5e-06, mom 5.4e-08)  |u|max 6.256  502s
+it  2250  res 1.804e-06 (cont 1.8e-06, mom 4.8e-08)  |u|max 6.256  510s
+it  2300  res 1.400e-06 (cont 1.4e-06, mom 4.2e-08)  |u|max 6.256  519s
+it  2350  res 1.692e-06 (cont 1.7e-06, mom 3.7e-08)  |u|max 6.256  527s
+it  2400  res 1.205e-06 (cont 1.2e-06, mom 3.2e-08)  |u|max 6.256  535s
+Converged: it=2442, cont=9.34e-07, 541s
+{
+ "res": 24,
+ "theta": 0.0,
+ "aspect": 1.0,
+ "cells": 1101600,
+ "iters": 2442,
+ "time_s": 541.2318141460419,
+ "final_res": 9.342181244286575e-07,
+ "XR_over_b": 2.306728363832745,
+ "XF_over_b": 0.5208333333333333,
+ "roof_reattach": true,
+ "umax": 6.256142041086832,
+ "kmax": 2.0631715301296367
+}
+Done: kl_cube_r24_th0/ (541 s)

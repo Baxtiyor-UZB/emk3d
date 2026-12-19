@@ -1,0 +1,35 @@
+bus split diesel 0.333 CNG 0.506 el 0.161; EV share 0.139
+
+=== low: s=1600 g/C=0.4 -> F_lane=640 veh/h/ln; k=120 veh/km/ln; v_queue(F/k)=5.3 km/h
+ EF_fleet free (50 km/h) = 0.189 g/km/veh  shares: pet:5%, cng:13%, lpg:2%, dsl:4%, dbus:32%, cbus:20%, trk:24%
+ EF_fleet queue (10 km/h) = 0.465 g/km/veh  shares: pet:4%, cng:10%, lpg:1%, dsl:4%, dbus:40%, cbus:19%, trk:21%
+ idle fleet = 1.65 g/h/veh  shares: car:29%, dcar:3%, bus:46%, trk:22%
+ q free: per lane 34 ug/m/s ; 8 lanes 268 ug/m/s
+ q queue lane A (F*EF(vq)) 83 ; B (k*idle) 55 ug/m/s per lane
+ 4-lane queue A 331, B 220; 8-lane cross-section at queue (4 queue A + 4 outbound free) 465
+  f-NO2 fleet (free flow, CNG-bus f=0.03) = 11.6 %
+  f-NO2 fleet (free flow, CNG-bus f=0.14) = 13.8 %
+
+=== central: s=1800 g/C=0.45 -> F_lane=810 veh/h/ln; k=131 veh/km/ln; v_queue(F/k)=6.2 km/h
+ EF_fleet free (40 km/h) = 0.431 g/km/veh  shares: pet:7%, cng:19%, lpg:2%, dsl:3%, dbus:16%, cbus:35%, trk:18%
+ EF_fleet queue (7 km/h) = 0.726 g/km/veh  shares: pet:7%, cng:20%, lpg:2%, dsl:3%, dbus:26%, cbus:21%, trk:22%
+ idle fleet = 4.20 g/h/veh  shares: car:67%, dcar:1%, bus:20%, trk:12%
+ q free: per lane 97 ug/m/s ; 8 lanes 776 ug/m/s
+ q queue lane A (F*EF(vq)) 163 ; B (k*idle) 153 ug/m/s per lane
+ 4-lane queue A 653, B 611; 8-lane cross-section at queue (4 queue A + 4 outbound free) 1041
+  f-NO2 fleet (free flow, CNG-bus f=0.03) = 7.7 %
+  f-NO2 fleet (free flow, CNG-bus f=0.14) = 11.6 %
+
+=== high: s=1900 g/C=0.5 -> F_lane=950 veh/h/ln; k=150 veh/km/ln; v_queue(F/k)=6.3 km/h
+ EF_fleet free (30 km/h) = 0.760 g/km/veh  shares: pet:9%, cng:25%, lpg:4%, dsl:2%, dbus:13%, cbus:30%, trk:16%
+ EF_fleet queue (5 km/h) = 1.083 g/km/veh  shares: pet:10%, cng:27%, lpg:3%, dsl:3%, dbus:16%, cbus:21%, trk:19%
+ idle fleet = 6.61 g/h/veh  shares: car:57%, dcar:1%, bus:33%, trk:9%
+ q free: per lane 201 ug/m/s ; 8 lanes 1604 ug/m/s
+ q queue lane A (F*EF(vq)) 286 ; B (k*idle) 275 ug/m/s per lane
+ 4-lane queue A 1143, B 1101; 8-lane cross-section at queue (4 queue A + 4 outbound free) 1945
+  f-NO2 fleet (free flow, CNG-bus f=0.03) = 5.9 %
+  f-NO2 fleet (free flow, CNG-bus f=0.14) = 9.2 %
+no-cat share 0.1: EF_fleet(40) 0.431 -> 0.519 g/km
+no-cat share 0.3: EF_fleet(40) 0.431 -> 0.694 g/km
+daily mean / peak ratio from Universum (55000/24)/5500 = 0.417
+Universum peak per approach lane 5509/14 = 394

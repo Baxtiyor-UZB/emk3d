@@ -1,0 +1,6 @@
+# CPU backend (tested versions in comments)
+numpy>=1.24        # 2.2.6
+scipy>=1.10        # 1.15.3
+pyamg>=5.0         # 5.4.1 (AMG for the pressure equation; also builds the GPU multigrid hierarchy)
+sympy>=1.12        # 1.14.0 (manufactured-solution test only)
+matplotlib>=3.7    # 3.10.9 (figures)

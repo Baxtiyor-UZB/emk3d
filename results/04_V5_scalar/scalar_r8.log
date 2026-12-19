@@ -1,0 +1,25 @@
+it     1  res 2.824e-02 (cont 2.8e-02, mom 8.0e-05)  |u|max 6.205  1s
+it   100  res 4.069e-04 (cont 4.1e-04, mom 5.7e-05)  |u|max 6.196  32s
+it   200  res 2.851e-05 (cont 2.9e-05, mom 4.1e-06)  |u|max 6.196  65s
+it   300  res 5.038e-06 (cont 5.0e-06, mom 7.1e-07)  |u|max 6.196  97s
+it   400  res 1.466e-06 (cont 1.5e-06, mom 1.1e-07)  |u|max 6.196  131s
+Yaqinlashdi: it=423, cont=7.99e-07, 138s
+{
+ "res": 8,
+ "theta": 0.0,
+ "cells": 103518,
+ "flow_iters": 423,
+ "scalar_time_s": 35.23187470436096,
+ "balance_rel": 9.921908850074601e-10,
+ "scalar_info": {
+  "iters": 408,
+  "change": 1.08050805893759e-13,
+  "balance": 9.921908850074601e-10,
+  "stop": "converged"
+ },
+ "c_min": 0.0,
+ "c_max": 2875.029774231965,
+ "neg_cells": 0,
+ "c_sum_V": 0.6420581542769384
+}
+Tayyor: run_scalar_res8_th0/  (174 s)

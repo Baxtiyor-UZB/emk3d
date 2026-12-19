@@ -1,0 +1,81 @@
+CODASC W/H=1 alpha_c=0 (theta=90) to'r 118x240x53 = 1500960 katak, d=H/16
+it     1  res 2.713e-02 (cont 2.7e-02, mom 3.8e-05)  |u|max 16.645  4s
+it   100  res 2.780e-04 (cont 2.8e-04, mom 2.2e-05)  |u|max 3.888  60s
+it   200  res 1.113e-04 (cont 1.1e-04, mom 1.6e-05)  |u|max 3.697  116s
+it   300  res 6.952e-05 (cont 7.0e-05, mom 1.3e-05)  |u|max 3.652  177s
+it   400  res 5.648e-05 (cont 5.6e-05, mom 1.1e-05)  |u|max 3.641  240s
+it   500  res 5.006e-05 (cont 5.0e-05, mom 9.5e-06)  |u|max 3.643  302s
+it   600  res 4.840e-05 (cont 4.8e-05, mom 8.6e-06)  |u|max 3.640  364s
+it   700  res 4.727e-05 (cont 4.7e-05, mom 7.8e-06)  |u|max 3.634  427s
+it   800  res 4.574e-05 (cont 4.6e-05, mom 7.1e-06)  |u|max 3.629  485s
+it   900  res 4.331e-05 (cont 4.3e-05, mom 6.4e-06)  |u|max 3.626  542s
+it  1000  res 3.931e-05 (cont 3.9e-05, mom 5.5e-06)  |u|max 3.625  599s
+it  1100  res 3.661e-05 (cont 3.7e-05, mom 4.7e-06)  |u|max 3.624  658s
+it  1200  res 3.441e-05 (cont 3.4e-05, mom 4.0e-06)  |u|max 3.624  716s
+it  1300  res 3.482e-05 (cont 3.5e-05, mom 3.6e-06)  |u|max 3.624  784s
+it  1400  res 3.282e-05 (cont 3.3e-05, mom 3.1e-06)  |u|max 3.624  855s
+it  1500  res 3.326e-05 (cont 3.3e-05, mom 2.9e-06)  |u|max 3.624  927s
+it  1600  res 3.419e-05 (cont 3.4e-05, mom 2.6e-06)  |u|max 3.624  996s
+it  1700  res 3.454e-05 (cont 3.5e-05, mom 2.5e-06)  |u|max 3.624  1065s
+it  1800  res 3.484e-05 (cont 3.5e-05, mom 2.4e-06)  |u|max 3.624  1135s
+it  1900  res 3.483e-05 (cont 3.5e-05, mom 2.3e-06)  |u|max 3.624  1203s
+it  2000  res 3.717e-05 (cont 3.7e-05, mom 2.3e-06)  |u|max 3.624  1267s
+it  2100  res 3.770e-05 (cont 3.8e-05, mom 2.2e-06)  |u|max 3.624  1332s
+it  2200  res 3.864e-05 (cont 3.9e-05, mom 2.1e-06)  |u|max 3.624  1398s
+it  2300  res 3.926e-05 (cont 3.9e-05, mom 1.9e-06)  |u|max 3.624  1468s
+it  2400  res 3.848e-05 (cont 3.8e-05, mom 1.8e-06)  |u|max 3.624  1538s
+it  2500  res 4.039e-05 (cont 4.0e-05, mom 1.6e-06)  |u|max 3.624  1611s
+it  2600  res 4.077e-05 (cont 4.1e-05, mom 1.5e-06)  |u|max 3.624  1683s
+it  2700  res 4.207e-05 (cont 4.2e-05, mom 1.5e-06)  |u|max 3.624  1755s
+it  2800  res 4.292e-05 (cont 4.3e-05, mom 1.5e-06)  |u|max 3.624  1824s
+it  2900  res 4.176e-05 (cont 4.2e-05, mom 1.5e-06)  |u|max 3.624  1893s
+it  3000  res 4.393e-05 (cont 4.4e-05, mom 1.5e-06)  |u|max 3.624  1964s
+{
+ "wh": 1.0,
+ "alpha_c": 0.0,
+ "theta": 90.0,
+ "res": 16,
+ "cells": 1500960,
+ "sct": 0.7,
+ "turb_model": "std",
+ "flow_iters": 3000,
+ "flow_time_s": 1963.5836265087128,
+ "final_res": 4.393072317435875e-05,
+ "scalar_info": {
+  "iters": 893,
+  "change": 4.086231104958073e-13,
+  "balance": 9.87148920111187e-10,
+  "stop": "converged"
+ },
+ "scalar_time_s": 137.75200057029724,
+ "xA_over_H": 0.03125000000000003,
+ "xB_over_H": 0.03125000000000003,
+ "wall_A": {
+  "n": 637,
+  "FAC2": 0.4599686028257457,
+  "FB": 0.3506830009934918,
+  "NMSE": 0.2961132714135272,
+  "R": 0.9277128112524227,
+  "obs_mean": 7.839657873579539,
+  "pred_mean": 5.500563449782546
+ },
+ "wall_B": {
+  "n": 637,
+  "FAC2": 0.4599686028257457,
+  "FB": 0.3506829240649286,
+  "NMSE": 0.29611318046493906,
+  "R": 0.9277128184555459,
+  "obs_mean": 7.839657873579539,
+  "pred_mean": 5.500563886355275
+ },
+ "both_walls": {
+  "n": 1274,
+  "FAC2": 0.4599686028257457,
+  "FB": 0.3506829625292095,
+  "NMSE": 0.2961132259392313,
+  "R": 0.9277128148539805,
+  "obs_mean": 7.839657873579539,
+  "pred_mean": 5.500563668068911
+ }
+}
+Tayyor: Y_a00_r16 (2103 s)

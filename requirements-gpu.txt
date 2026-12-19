@@ -1,0 +1,2 @@
+# GPU backend (FP64), NVIDIA GPU with CUDA 12; tested with CuPy 14.2 on an RTX 3090
+cupy-cuda12x[ctk]>=13

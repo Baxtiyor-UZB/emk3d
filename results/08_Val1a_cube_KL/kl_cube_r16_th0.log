@@ -1,0 +1,44 @@
+To'r 114x88x44 = 441408 katak, bino 4096 katak, d = b/16
+it     1  res 2.378e-02 (cont 2.4e-02, mom 2.9e-05)  |u|max 9.622  1s
+it    50  res 1.077e-03 (cont 1.1e-03, mom 3.3e-05)  |u|max 6.182  19s
+it   100  res 6.794e-04 (cont 6.8e-04, mom 3.2e-05)  |u|max 6.180  36s
+it   150  res 5.322e-04 (cont 5.3e-04, mom 2.5e-05)  |u|max 6.180  54s
+it   200  res 2.837e-04 (cont 2.8e-04, mom 1.9e-05)  |u|max 6.180  71s
+it   250  res 1.660e-04 (cont 1.7e-04, mom 1.5e-05)  |u|max 6.180  88s
+it   300  res 1.541e-04 (cont 1.5e-04, mom 1.0e-05)  |u|max 6.180  106s
+it   350  res 1.029e-04 (cont 1.0e-04, mom 7.0e-06)  |u|max 6.180  123s
+it   400  res 8.232e-05 (cont 8.2e-05, mom 4.7e-06)  |u|max 6.180  140s
+it   450  res 5.288e-05 (cont 5.3e-05, mom 3.1e-06)  |u|max 6.180  156s
+it   500  res 4.807e-05 (cont 4.8e-05, mom 2.1e-06)  |u|max 6.180  171s
+it   550  res 2.222e-05 (cont 2.2e-05, mom 1.4e-06)  |u|max 6.180  187s
+it   600  res 1.915e-05 (cont 1.9e-05, mom 9.9e-07)  |u|max 6.180  203s
+it   650  res 2.076e-05 (cont 2.1e-05, mom 7.3e-07)  |u|max 6.180  215s
+it   700  res 9.662e-06 (cont 9.7e-06, mom 5.6e-07)  |u|max 6.180  229s
+it   750  res 7.956e-06 (cont 8.0e-06, mom 4.5e-07)  |u|max 6.180  246s
+it   800  res 5.275e-06 (cont 5.3e-06, mom 3.7e-07)  |u|max 6.180  263s
+it   850  res 4.163e-06 (cont 4.2e-06, mom 3.1e-07)  |u|max 6.180  280s
+it   900  res 3.051e-06 (cont 3.1e-06, mom 2.5e-07)  |u|max 6.180  298s
+it   950  res 3.930e-06 (cont 3.9e-06, mom 2.1e-07)  |u|max 6.180  316s
+it  1000  res 2.531e-06 (cont 2.5e-06, mom 1.7e-07)  |u|max 6.180  336s
+it  1050  res 2.662e-06 (cont 2.7e-06, mom 1.3e-07)  |u|max 6.180  357s
+it  1100  res 2.679e-06 (cont 2.7e-06, mom 1.0e-07)  |u|max 6.180  378s
+it  1150  res 1.968e-06 (cont 2.0e-06, mom 8.0e-08)  |u|max 6.180  399s
+it  1200  res 1.408e-06 (cont 1.4e-06, mom 6.0e-08)  |u|max 6.180  421s
+it  1250  res 1.280e-06 (cont 1.3e-06, mom 4.4e-08)  |u|max 6.180  442s
+Yaqinlashdi: it=1284, cont=9.88e-07, 457s
+{
+ "res": 16,
+ "theta": 0.0,
+ "aspect": 1.0,
+ "turb_model": "kl",
+ "cells": 441408,
+ "iters": 1284,
+ "time_s": 456.55224800109863,
+ "final_res": 9.880095221352143e-07,
+ "XR_over_b": 2.3034950433082613,
+ "XF_over_b": 0.46875,
+ "roof_reattach": false,
+ "umax": 6.180215250430942,
+ "kmax": 1.5327020379278895
+}
+Tayyor: kl_cube_r16_th0/ (457 s)

@@ -1,0 +1,26 @@
+To'r 71x54x27 = 103518 katak, bino 512 katak, d = b/8
+it     1  res 2.824e-02 (cont 2.8e-02, mom 8.0e-05)  |u|max 6.205  1s
+it    50  res 1.100e-03 (cont 1.1e-03, mom 7.2e-05)  |u|max 6.196  16s
+it   100  res 4.069e-04 (cont 4.1e-04, mom 5.7e-05)  |u|max 6.196  31s
+it   150  res 1.223e-04 (cont 1.2e-04, mom 1.8e-05)  |u|max 6.196  43s
+it   200  res 4.468e-05 (cont 4.5e-05, mom 4.1e-06)  |u|max 6.196  50s
+it   250  res 1.384e-05 (cont 1.4e-05, mom 1.5e-06)  |u|max 6.196  61s
+it   300  res 5.541e-06 (cont 5.5e-06, mom 7.1e-07)  |u|max 6.196  77s
+it   350  res 3.292e-06 (cont 3.3e-06, mom 3.3e-07)  |u|max 6.196  94s
+it   400  res 1.458e-06 (cont 1.5e-06, mom 1.1e-07)  |u|max 6.196  111s
+Yaqinlashdi: it=417, cont=9.80e-07, 116s
+{
+ "res": 8,
+ "theta": 0.0,
+ "aspect": 1.0,
+ "cells": 103518,
+ "iters": 417,
+ "time_s": 116.21577548980713,
+ "final_res": 9.801922916142237e-07,
+ "XR_over_b": 2.252616486428951,
+ "XF_over_b": 0.3125000000000001,
+ "roof_reattach": false,
+ "umax": 6.1957186888495865,
+ "kmax": 1.9293908679685656
+}
+Tayyor: run_cube_res8_th0_ar1/ (116 s)

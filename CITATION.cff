@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper given under preferred-citation."
+title: "emc3d: GPU-accelerated finite-volume RANS solver for urban pollutant dispersion"
+version: "0.10.0"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/Baxtiyor-UZB/emk3d"
+keywords: [RANS, k-epsilon, finite volume, urban dispersion, GPU, CFD, verification and validation]
+authors: &authors
+  - family-names: Boborakhimov
+    given-names: Bakhtiyor I.
+    affiliation: "Digital Technologies and Artificial Intelligence Development Research Institute, Tashkent, Uzbekistan"
+  - family-names: Tashtemirova
+    given-names: Nadira N.
+    affiliation: "Digital Technologies and Artificial Intelligence Development Research Institute, Tashkent, Uzbekistan"
+  - family-names: Narzullayeva
+    given-names: Nigora U.
+    affiliation: "Samarkand State University named after Sharof Rashidov, Samarkand, Uzbekistan"
+  - family-names: Eshboyeva
+    given-names: Nodira F.
+    affiliation: "Tashkent State Agrarian University, Tashkent, Uzbekistan"
+  - family-names: Islamova
+    given-names: Odila A.
+    affiliation: "Tashkent University of Information Technologies, Tashkent, Uzbekistan"
+  - family-names: Chay
+    given-names: Zoya S.
+    affiliation: "Tashkent University of Information Technologies, Tashkent, Uzbekistan"
+  - family-names: Noraliev
+    given-names: Nurilla X.
+    affiliation: "Tashkent State Agrarian University, Tashkent, Uzbekistan"
+preferred-citation:
+  type: article
+  title: "Path-independent convergence and direction-adaptive open boundaries in a finite-volume RANS solver for urban pollutant dispersion"
+  authors: *authors
+  journal: "Mathematics"
+  year: 2026
+  status: submitted

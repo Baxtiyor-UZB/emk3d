@@ -1,0 +1,164 @@
+To'r 180x180x34 = 1101600 katak; binolar 14326 katak (16.2 % maydon)
+Boshlang'ich maydonlar: tash_dx4_th225/fields_th225.npz
+it     1  res 2.499e-02 (cont 2.5e-02, mom 3.7e-06)  |u|max 4.764  3s
+it    50  res 4.952e-05 (cont 5.0e-05, mom 2.4e-07)  |u|max 4.692  20s
+it   100  res 3.067e-05 (cont 3.1e-05, mom 2.1e-07)  |u|max 4.690  38s
+it   150  res 2.627e-05 (cont 2.6e-05, mom 2.0e-07)  |u|max 4.690  56s
+it   200  res 2.287e-05 (cont 2.3e-05, mom 1.8e-07)  |u|max 4.690  74s
+it   250  res 2.123e-05 (cont 2.1e-05, mom 1.9e-07)  |u|max 4.689  92s
+it   300  res 2.089e-05 (cont 2.1e-05, mom 1.8e-07)  |u|max 4.690  110s
+it   350  res 2.177e-05 (cont 2.2e-05, mom 1.7e-07)  |u|max 4.690  129s
+it   400  res 1.985e-05 (cont 2.0e-05, mom 1.6e-07)  |u|max 4.690  147s
+it   450  res 1.856e-05 (cont 1.9e-05, mom 1.6e-07)  |u|max 4.690  165s
+it   500  res 1.741e-05 (cont 1.7e-05, mom 1.5e-07)  |u|max 4.690  183s
+it   550  res 1.820e-05 (cont 1.8e-05, mom 1.5e-07)  |u|max 4.690  201s
+it   600  res 1.732e-05 (cont 1.7e-05, mom 1.4e-07)  |u|max 4.690  219s
+it   650  res 1.684e-05 (cont 1.7e-05, mom 1.4e-07)  |u|max 4.690  238s
+it   700  res 1.555e-05 (cont 1.6e-05, mom 1.3e-07)  |u|max 4.690  256s
+it   750  res 1.561e-05 (cont 1.6e-05, mom 1.3e-07)  |u|max 4.690  274s
+it   800  res 1.539e-05 (cont 1.5e-05, mom 1.2e-07)  |u|max 4.690  292s
+it   850  res 1.517e-05 (cont 1.5e-05, mom 1.2e-07)  |u|max 4.690  310s
+it   900  res 1.472e-05 (cont 1.5e-05, mom 1.1e-07)  |u|max 4.690  328s
+it   950  res 1.414e-05 (cont 1.4e-05, mom 1.1e-07)  |u|max 4.690  346s
+it  1000  res 1.341e-05 (cont 1.3e-05, mom 1.1e-07)  |u|max 4.690  364s
+it  1050  res 1.352e-05 (cont 1.4e-05, mom 1.0e-07)  |u|max 4.690  382s
+it  1100  res 1.402e-05 (cont 1.4e-05, mom 1.0e-07)  |u|max 4.690  400s
+it  1150  res 1.357e-05 (cont 1.4e-05, mom 9.6e-08)  |u|max 4.690  418s
+it  1200  res 1.307e-05 (cont 1.3e-05, mom 9.9e-08)  |u|max 4.690  436s
+it  1250  res 1.256e-05 (cont 1.3e-05, mom 9.2e-08)  |u|max 4.690  454s
+it  1300  res 1.315e-05 (cont 1.3e-05, mom 9.4e-08)  |u|max 4.690  472s
+it  1350  res 1.318e-05 (cont 1.3e-05, mom 9.2e-08)  |u|max 4.690  490s
+it  1400  res 1.289e-05 (cont 1.3e-05, mom 9.2e-08)  |u|max 4.690  508s
+it  1450  res 1.249e-05 (cont 1.2e-05, mom 8.8e-08)  |u|max 4.690  526s
+it  1500  res 1.246e-05 (cont 1.2e-05, mom 8.8e-08)  |u|max 4.690  544s
+it  1550  res 1.202e-05 (cont 1.2e-05, mom 8.9e-08)  |u|max 4.690  562s
+it  1600  res 1.217e-05 (cont 1.2e-05, mom 8.6e-08)  |u|max 4.690  580s
+it  1650  res 1.257e-05 (cont 1.3e-05, mom 8.7e-08)  |u|max 4.690  598s
+it  1700  res 1.224e-05 (cont 1.2e-05, mom 8.3e-08)  |u|max 4.690  616s
+it  1750  res 1.181e-05 (cont 1.2e-05, mom 8.7e-08)  |u|max 4.690  634s
+it  1800  res 1.161e-05 (cont 1.2e-05, mom 8.2e-08)  |u|max 4.690  652s
+it  1850  res 1.226e-05 (cont 1.2e-05, mom 8.5e-08)  |u|max 4.690  670s
+it  1900  res 1.230e-05 (cont 1.2e-05, mom 8.3e-08)  |u|max 4.690  688s
+it  1950  res 1.210e-05 (cont 1.2e-05, mom 8.5e-08)  |u|max 4.690  706s
+it  2000  res 1.169e-05 (cont 1.2e-05, mom 8.1e-08)  |u|max 4.690  723s
+it  2050  res 1.188e-05 (cont 1.2e-05, mom 8.2e-08)  |u|max 4.690  743s
+it  2100  res 1.155e-05 (cont 1.2e-05, mom 8.4e-08)  |u|max 4.690  761s
+it  2150  res 1.172e-05 (cont 1.2e-05, mom 8.1e-08)  |u|max 4.690  779s
+it  2200  res 1.202e-05 (cont 1.2e-05, mom 8.2e-08)  |u|max 4.690  795s
+it  2250  res 1.173e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  811s
+it  2300  res 1.134e-05 (cont 1.1e-05, mom 8.3e-08)  |u|max 4.690  827s
+it  2350  res 1.129e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  840s
+it  2400  res 1.192e-05 (cont 1.2e-05, mom 8.2e-08)  |u|max 4.690  851s
+it  2450  res 1.193e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  861s
+it  2500  res 1.179e-05 (cont 1.2e-05, mom 8.2e-08)  |u|max 4.690  871s
+it  2550  res 1.137e-05 (cont 1.1e-05, mom 7.9e-08)  |u|max 4.690  881s
+it  2600  res 1.164e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  891s
+it  2650  res 1.137e-05 (cont 1.1e-05, mom 8.2e-08)  |u|max 4.690  901s
+it  2700  res 1.154e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  912s
+it  2750  res 1.180e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  922s
+it  2800  res 1.150e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  939s
+it  2850  res 1.112e-05 (cont 1.1e-05, mom 8.2e-08)  |u|max 4.690  955s
+it  2900  res 1.117e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  965s
+it  2950  res 1.176e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  981s
+it  3000  res 1.178e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  999s
+it  3050  res 1.166e-05 (cont 1.2e-05, mom 8.1e-08)  |u|max 4.690  1008s
+it  3100  res 1.123e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1017s
+it  3150  res 1.154e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  1036s
+it  3200  res 1.130e-05 (cont 1.1e-05, mom 8.1e-08)  |u|max 4.690  1056s
+it  3250  res 1.146e-05 (cont 1.1e-05, mom 7.9e-08)  |u|max 4.690  1067s
+it  3300  res 1.169e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  1083s
+it  3350  res 1.139e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  1105s
+it  3400  res 1.102e-05 (cont 1.1e-05, mom 8.1e-08)  |u|max 4.690  1126s
+it  3450  res 1.112e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1148s
+it  3500  res 1.170e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  1160s
+it  3550  res 1.170e-05 (cont 1.2e-05, mom 7.8e-08)  |u|max 4.690  1178s
+it  3600  res 1.159e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  1200s
+it  3650  res 1.116e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  1222s
+it  3700  res 1.150e-05 (cont 1.2e-05, mom 7.8e-08)  |u|max 4.690  1244s
+it  3750  res 1.127e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1266s
+it  3800  res 1.143e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1288s
+it  3850  res 1.163e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  1305s
+it  3900  res 1.134e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1318s
+it  3950  res 1.097e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1340s
+it  4000  res 1.110e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1362s
+it  4050  res 1.166e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  1385s
+it  4100  res 1.166e-05 (cont 1.2e-05, mom 7.8e-08)  |u|max 4.690  1407s
+it  4150  res 1.156e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  1429s
+it  4200  res 1.113e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  1451s
+it  4250  res 1.148e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1472s
+it  4300  res 1.126e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1494s
+it  4350  res 1.141e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1516s
+it  4400  res 1.160e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  1538s
+it  4450  res 1.130e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1560s
+it  4500  res 1.094e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1582s
+it  4550  res 1.109e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1603s
+it  4600  res 1.165e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  1625s
+it  4650  res 1.164e-05 (cont 1.2e-05, mom 7.7e-08)  |u|max 4.690  1647s
+it  4700  res 1.154e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  1668s
+it  4750  res 1.111e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  1690s
+it  4800  res 1.148e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1712s
+it  4850  res 1.126e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1734s
+it  4900  res 1.141e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1757s
+it  4950  res 1.159e-05 (cont 1.2e-05, mom 7.8e-08)  |u|max 4.690  1768s
+it  5000  res 1.128e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1787s
+it  5050  res 1.092e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1809s
+it  5100  res 1.108e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  1831s
+it  5150  res 1.164e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  1853s
+it  5200  res 1.163e-05 (cont 1.2e-05, mom 7.7e-08)  |u|max 4.690  1876s
+it  5250  res 1.153e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  1898s
+it  5300  res 1.109e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  1920s
+it  5350  res 1.148e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1943s
+it  5400  res 1.126e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  1964s
+it  5450  res 1.141e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  1983s
+it  5500  res 1.158e-05 (cont 1.2e-05, mom 7.8e-08)  |u|max 4.690  2002s
+it  5550  res 1.127e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  2021s
+it  5600  res 1.091e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  2040s
+it  5650  res 1.107e-05 (cont 1.1e-05, mom 7.6e-08)  |u|max 4.690  2058s
+it  5700  res 1.164e-05 (cont 1.2e-05, mom 7.9e-08)  |u|max 4.690  2077s
+it  5750  res 1.161e-05 (cont 1.2e-05, mom 7.7e-08)  |u|max 4.690  2097s
+it  5800  res 1.152e-05 (cont 1.2e-05, mom 8.0e-08)  |u|max 4.690  2116s
+it  5850  res 1.108e-05 (cont 1.1e-05, mom 7.7e-08)  |u|max 4.690  2134s
+it  5900  res 1.148e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  2153s
+it  5950  res 1.127e-05 (cont 1.1e-05, mom 8.0e-08)  |u|max 4.690  2173s
+it  6000  res 1.141e-05 (cont 1.1e-05, mom 7.8e-08)  |u|max 4.690  2192s
+Chiziqli manbalar: {'total_emission_ug_s': np.float64(910608.3487475283), 'lost_in_buildings_ug_s': 0.0, 'source_cells': 2032}
+{
+ "theta": 225.0,
+ "bc": {
+  "zm": "wall",
+  "zp": "symmetry",
+  "xm": "outlet",
+  "xp": "inlet",
+  "ym": "outlet",
+  "yp": "inlet"
+ },
+ "iters": 6000,
+ "flow_time_s": 2191.712201356888,
+ "final_res": 1.1414641115690048e-05,
+ "scalar_balance": 9.699865551241552e-10,
+ "scalar_info": {
+  "iters": 701,
+  "change": 5.37431849269615e-13,
+  "balance": 9.699865551241552e-10,
+  "stop": "converged"
+ },
+ "roads": {
+  "total_emission_ug_s": 910608.3487475283,
+  "lost_in_buildings_ug_s": 0.0,
+  "source_cells": 2032
+ },
+ "pedestrian": {
+  "z": 2.0,
+  "c_mean": 30.462941361121374,
+  "c_p95": 148.36929770577774,
+  "c_p99": 312.2128479445545,
+  "c_max": 425.65936740497926,
+  "U_mean": 1.3713935152398187
+ },
+ "ground": "rough",
+ "turb": "ske",
+ "c_ground_max": 425.65936740497926,
+ "neg_cells": 0,
+ "umax": 6.296726210740359
+}
+Tayyor: tash_dx4_th225_cont

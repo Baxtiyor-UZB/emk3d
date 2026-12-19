@@ -1,0 +1,26 @@
+Grid 71x54x27 = 103518 cells, building 512 cells, d = b/8
+it     1  res 2.824e-02 (cont 2.8e-02, mom 8.0e-05)  |u|max 6.205  0s
+it    50  res 1.100e-03 (cont 1.1e-03, mom 7.2e-05)  |u|max 6.196  4s
+it   100  res 4.069e-04 (cont 4.1e-04, mom 5.7e-05)  |u|max 6.196  8s
+it   150  res 1.129e-04 (cont 1.1e-04, mom 1.8e-05)  |u|max 6.196  12s
+it   200  res 2.726e-05 (cont 2.7e-05, mom 4.1e-06)  |u|max 6.196  17s
+it   250  res 1.360e-05 (cont 1.4e-05, mom 1.5e-06)  |u|max 6.196  21s
+it   300  res 5.543e-06 (cont 5.5e-06, mom 7.1e-07)  |u|max 6.196  25s
+it   350  res 3.045e-06 (cont 3.0e-06, mom 3.3e-07)  |u|max 6.196  29s
+it   400  res 1.661e-06 (cont 1.7e-06, mom 1.1e-07)  |u|max 6.196  33s
+Converged: it=418, cont=9.83e-07, 35s
+{
+ "res": 8,
+ "theta": 0.0,
+ "aspect": 1.0,
+ "cells": 103518,
+ "iters": 418,
+ "time_s": 34.591328620910645,
+ "final_res": 9.827192417152583e-07,
+ "XR_over_b": 2.252616466488474,
+ "XF_over_b": 0.3125000000000001,
+ "roof_reattach": false,
+ "umax": 6.195718688853803,
+ "kmax": 1.9293908559051083
+}
+Done: run_cube_res8_th0_ar1_check/ (35 s)

@@ -1,0 +1,74 @@
+Grid 180x180x34 = 1101600 cells; buildings 14326 cells (16.2 % of area)
+Initial fields: ~/emc3d_ishlar/v09/results/v09/tash_dx4_th45/fields_th45.npz
+it     1  res 2.549e-02 (cont 2.5e-02, mom 3.8e-06)  |u|max 4.462  2s
+it    50  res 3.248e-05 (cont 3.2e-05, mom 8.8e-08)  |u|max 4.462  15s
+it   100  res 1.130e-05 (cont 1.1e-05, mom 6.0e-08)  |u|max 4.462  31s
+it   150  res 3.705e-06 (cont 3.7e-06, mom 4.0e-08)  |u|max 4.462  45s
+it   200  res 2.329e-06 (cont 2.3e-06, mom 3.0e-08)  |u|max 4.462  58s
+it   250  res 1.773e-06 (cont 1.8e-06, mom 2.7e-08)  |u|max 4.462  71s
+it   300  res 1.425e-06 (cont 1.4e-06, mom 2.5e-08)  |u|max 4.462  84s
+it   350  res 1.375e-06 (cont 1.4e-06, mom 2.4e-08)  |u|max 4.462  97s
+it   400  res 1.225e-06 (cont 1.2e-06, mom 2.3e-08)  |u|max 4.462  111s
+Converged: it=435, cont=9.97e-07, 120s
+Line sources: {'total_emission_ug_s': np.float64(1222180.7967462298), 'lost_in_buildings_ug_s': 0.0, 'source_cells': 2321}
+scenario markaziy: {"weights": {"R0": 0.78, "R1": 0.78, "Q0_150": 0.24, "Q150_200": 0.24}, "total_ug_s": 1137780.6396391029, "balance": -9.74782090908337e-10, "scalar_info": {"iters": 619, "change": 7.219870570921004e-13, "balance": -9.747822608716202e-10, "stop": "converged"}, "neg_cells": 0}
+{
+ "theta": 45.0,
+ "bc": {
+  "zm": "wall",
+  "zp": "symmetry",
+  "xm": "inlet",
+  "xp": "outlet",
+  "ym": "inlet",
+  "yp": "outlet"
+ },
+ "iters": 435,
+ "flow_time_s": 119.87914109230042,
+ "final_res": 9.970940406159974e-07,
+ "scalar_balance": 9.646720982665698e-10,
+ "scalar_info": {
+  "iters": 619,
+  "change": 7.219870570921004e-13,
+  "balance": -9.747822608716202e-10,
+  "stop": "converged"
+ },
+ "roads": {
+  "total_emission_ug_s": 1222180.7967462298,
+  "lost_in_buildings_ug_s": 0.0,
+  "source_cells": 2321
+ },
+ "pedestrian": {
+  "z": 2.0,
+  "c_mean": 36.15641581330802,
+  "c_p95": 208.6750298794394,
+  "c_p99": 351.01042316651353,
+  "c_max": 424.991092427859,
+  "U_mean": 1.4428196523638488
+ },
+ "ground": "rough",
+ "turb": "ske",
+ "basis": {
+  "markaziy": {
+   "weights": {
+    "R0": 0.78,
+    "R1": 0.78,
+    "Q0_150": 0.24,
+    "Q150_200": 0.24
+   },
+   "total_ug_s": 1137780.6396391029,
+   "balance": -9.74782090908337e-10,
+   "scalar_info": {
+    "iters": 619,
+    "change": 7.219870570921004e-13,
+    "balance": -9.747822608716202e-10,
+    "stop": "converged"
+   },
+   "neg_cells": 0
+  }
+ },
+ "basis_q": 1000.0,
+ "c_ground_max": 424.991092427859,
+ "neg_cells": 0,
+ "umax": 6.30086246889597
+}
+Done: ts_dx4_th45_sct07r

@@ -1,0 +1,15 @@
+{
+ "res": 6,
+ "theta": 0.0,
+ "aspect": 1.0,
+ "turb_model": "kl",
+ "cells": 56144,
+ "iters": 290,
+ "time_s": 58.83564257621765,
+ "final_res": 9.82113770980814e-07,
+ "XR_over_b": 2.2169497701205114,
+ "XF_over_b": 0.0,
+ "roof_reattach": false,
+ "umax": 6.192679922893162,
+ "kmax": 1.112492882670221
+}
